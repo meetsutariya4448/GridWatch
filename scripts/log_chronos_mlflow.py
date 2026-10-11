@@ -26,19 +26,26 @@ def main():
     rt = json.loads((EVIDENCE / "m7" / f"runtime_{stage}.json").read_text())
     led = pd.read_parquet(ARTIFACTS.parent / rt["ledger"])
     tl = Timeline(P)
+    tags_extra = {}
+    if stage == "sensitivity_delay48":
+        import copy
+        p48 = copy.deepcopy(P)
+        p48["timeline"].update({"delay_hours": 48, "horizon_steps": 72, "scored_steps": [49, 72]})
+        tl = Timeline(p48)
+        tags_extra = {"assumed_delay_hours": 48, "prediction_steps": 72, "scored_steps": "49-72", "bridge_steps": 48}
     s = data.load_series()
     scale = mase_scale(s, "2022-01-01T00:00Z", "2024-01-01T00:00Z")["scale"]
     sc = score_ledger(led, s, tl)
     agg = aggregate_point(daily_point_scores(sc), scale)
     tracking.setup(data.region())
     with mlflow.start_run(run_name=f"{stage}-chronos2-{CFG['revision'][:8]}-{data.snapshot_hash()[:8]}"):
-        mlflow.set_tags({**tracking.common_tags(), "stage": stage, "model_family": "chronos2",
+        mlflow.set_tags({**tracking.common_tags(tags_extra), "stage": stage, "model_family": "chronos2",
                          "config_id": f"chronos2-{CFG['revision'][:8]}", "role": "pretrained",
                          "forecasts_sha256": rt["ledger_sha256"], "weight_sha256": rt["env"]["weight_sha256"]})
         mlflow.log_params({"model_id": CFG["model_id"], "revision": CFG["revision"], "device": rt["env"]["device"],
                            "dtype": rt["env"]["dtype"], "torch_threads": rt["env"]["torch_threads"],
                            "batch_size": rt["env"]["batch_size"], "context": CFG["context"],
-                           "prediction_length": CFG["prediction_length"], "quantiles": str(CFG["quantiles"]),
+                           "prediction_length": rt["env"]["prediction_length"], "quantiles": str(CFG["quantiles"]),
                            "point": "native median", "cross_learning": False, "torch": rt["env"]["torch"],
                            "first_origin": rt["first_origin"], "last_origin": rt["last_origin"]})
         m = {f"{stage}_{k}": v for k, v in agg.items() if isinstance(v, (int, float))}

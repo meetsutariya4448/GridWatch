@@ -1,0 +1,19 @@
+contrast,left_out_month,rel_mae_change
+lightgbm - weekly_seasonal,1,-0.3876639084601863
+lightgbm - weekly_seasonal,2,-0.35765501240932396
+lightgbm - weekly_seasonal,3,-0.38364306585644725
+lightgbm - weekly_seasonal,4,-0.36223242735459826
+lightgbm - weekly_seasonal,5,-0.38326156397187905
+lightgbm - weekly_seasonal,6,-0.3725089381727713
+lightgbm - weekly_seasonal,7,-0.3747661643610972
+lightgbm - weekly_seasonal,8,-0.3872219772273927
+lightgbm - weekly_seasonal,9,-0.3863913996436965
+chronos2 - lightgbm,1,0.03361877646240963
+chronos2 - lightgbm,2,0.02415703883834963
+chronos2 - lightgbm,3,0.044070729374137585
+chronos2 - lightgbm,4,0.04510443763598948
+chronos2 - lightgbm,5,0.05586787357124834
+chronos2 - lightgbm,6,0.03168769498799029
+chronos2 - lightgbm,7,0.038891513592871574
+chronos2 - lightgbm,8,0.036033225343908626
+chronos2 - lightgbm,9,0.03959523541599563

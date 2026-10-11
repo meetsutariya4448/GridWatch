@@ -59,8 +59,17 @@ def ledger_rows(origins, out, tl, run_tag):
 
 
 def main():
+    global CFG
     mode = sys.argv[1]
     tl = Timeline(P)
+    if mode == "delay48":
+        import copy
+        p48 = copy.deepcopy(P)
+        d = p48["timeline"]["sensitivity_delay_hours"]
+        p48["timeline"].update({"delay_hours": d, "horizon_steps": d + 24, "scored_steps": [d + 1, d + 24]})
+        tl = Timeline(p48)
+        CFG = dict(CFG, prediction_length=d + 24)
+        sys.argv = [sys.argv[0], "sensitivity_delay48", sys.argv[2], sys.argv[3]]
     series = data.load_series()
     reg = data.load_registry()
     proc = psutil.Process()
@@ -74,12 +83,13 @@ def main():
     env = {"device": "cpu", "dtype": "float32", "torch_threads": torch.get_num_threads(), "batch_size": 1,
            "torch": torch.__version__, "cache_bytes": dir_bytes(PATH), "weight_sha256": file_sha256(PATH / "model.safetensors"),
            "revision": CFG["revision"], "context": CFG["context"], "prediction_length": CFG["prediction_length"]}
-    if mode == "pilot":
+    if sys.argv[1] == "pilot":
         origins = pd.DatetimeIndex(pd.to_datetime(["2025-01-15", "2025-02-15", "2025-04-15", "2025-05-15", "2025-07-15",
                                                    "2025-08-15", "2025-10-15", "2025-11-15"]).tz_localize("UTC"))
         stage = "pilot2025"
     else:
         stage, first, last = sys.argv[1], sys.argv[2], sys.argv[3]
+        mode = stage
         r = reg[reg["eligible"]]
         origins = pd.DatetimeIndex(r.loc[(r["origin_utc"] >= pd.Timestamp(first, tz="UTC")) &
                                          (r["origin_utc"] <= pd.Timestamp(last, tz="UTC")), "origin_utc"])

@@ -1,0 +1,33 @@
+{
+ "stage": "sensitivity_delay48",
+ "origins": 273,
+ "first_origin": "2026-01-01 00:00:00+00:00",
+ "last_origin": "2026-09-30 00:00:00+00:00",
+ "load_seconds": 3.441249333000087,
+ "first_call_seconds": 0.07643012500011537,
+ "warm_mean_seconds": 0.044102554533053,
+ "warm_p95_seconds": 0.044746548249986515,
+ "warm_max_seconds": 0.0463127919992985,
+ "total_inference_seconds": 12.072324957990531,
+ "rss_before_load_bytes": 144359424,
+ "rss_after_load_bytes": 516653056,
+ "peak_rss_sampled_bytes": 1015971840,
+ "ru_maxrss_bytes": 1030815744,
+ "additional_rss_bytes": 871612416,
+ "failures": [],
+ "ledger": "artifacts/forecasts/sensitivity_delay48/chronos2-e19c427c.parquet",
+ "ledger_sha256": "afb7c4fa0be1bbd2d8e774971f26d520b666492fd50c0e695ee8d75da2dc8e8d",
+ "env": {
+  "device": "cpu",
+  "dtype": "float32",
+  "torch_threads": 4,
+  "batch_size": 1,
+  "torch": "2.14.1",
+  "cache_bytes": 477940699,
+  "weight_sha256": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42",
+  "revision": "e19c427c73837c00b5e932da5fbfede2929677ce",
+  "context": 504,
+  "prediction_length": 72
+ },
+ "finished_at_utc": "2026-10-11T19:25:32.686329+00:00"
+}

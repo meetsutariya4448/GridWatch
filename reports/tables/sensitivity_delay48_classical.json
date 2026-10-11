@@ -1,0 +1,43 @@
+{
+ "delay_hours": 48,
+ "scheduled_test_origins": 273,
+ "eligible_test_origins": 273,
+ "models": {
+  "weekly_seasonal": {
+   "origins": 273,
+   "targets": 6552,
+   "mae": 4288.095543345544,
+   "rmse": 5950.295596026946,
+   "wape": 0.07129944919430913,
+   "mase": 0.947502303026504,
+   "bias": -417.44658119658123,
+   "peak_error_mean": -609.6849816849817,
+   "peak_abs_error_mean": 5124.336996336996,
+   "fit_failures": 0
+  },
+  "daily_seasonal": {
+   "origins": 273,
+   "targets": 6552,
+   "mae": 4082.4348290598286,
+   "rmse": 5516.311674818816,
+   "wape": 0.06787986688760538,
+   "mase": 0.9020592856174844,
+   "bias": -161.96077533577537,
+   "peak_error_mean": -234.17948717948718,
+   "peak_abs_error_mean": 4308.2307692307695,
+   "fit_failures": 0
+  },
+  "lightgbm": {
+   "origins": 273,
+   "targets": 6552,
+   "mae": 3215.022604742739,
+   "rmse": 4360.210213045901,
+   "wape": 0.05345714398111734,
+   "mase": 0.7103949274179086,
+   "bias": -616.0973137367189,
+   "peak_error_mean": -2017.7933448544718,
+   "peak_abs_error_mean": 4233.950823450632,
+   "fit_failures": 0
+  }
+ }
+}
