@@ -13,8 +13,8 @@ judged), **passed** (gate criteria met with evidence), **failed**, **blocked** (
 | M4 Harmonic AR(1) | **passed (qualified)** | 9 configs × 12 refits; all MLE converged; 4 near-unit-root fits rejected by the gate and replaced by the logged fallback; locked config had 0 failures | — |
 | M5 LightGBM & selection | **passed** | 8-config grid, ctx168 + demand-only ablations; champion LightGBM locked (configs/locked_selection.yaml, docs/selection_record.md) using origins ≤ 2024-12-30 | — |
 | M6 MLflow evidence | **passed** | SQLite + local artifacts; 28 child runs; evidence/mlflow_recovery_check_validation2024.json (artifact by run ID, hash, model reload max diff 0.0, DuckDB score = logged metric, shared denominators); UI bound to 127.0.0.1 | — |
-| M7 Chronos-2 | planned | — | M2, M5 |
-| M8 Uncertainty | planned | — | M3–M7 |
+| M7 Chronos-2 | **executing** (pretest done; test pending Phase 4) | pinned weights verified; adapter tests (grouping isolation + positive control, native quantiles); pilot gates passed; 396 pretest origins, 0 failures; docs/pretrained_model_audit.md | — |
+| M8 Uncertainty | **passed** | configs/locked_calibration.yaml (lock committed before test); reports/calibration_report.md; tests/test_calibration.py (maturity, support, future-residual invariance, rank rules) | — |
 | M9 Reliability & paired inference | planned | — | M8 |
 | M10 Figures; S3 | planned | — | M9; S3 needs separate approval + non-root credentials |
 | M11 Tests & clean rebuild | planned | — | M0–M10 |
@@ -46,3 +46,9 @@ judged), **passed** (gate criteria met with evidence), **failed**, **blocked** (
   passed (native quantile mapping, finite/ordered outputs, solo = batched under later-origin mutation,
   positive control with cross-learning detects sharing). Chronos Datasets contains ERCOT zone load
   2004-01-01..2021-09-01 (possible region overlap; inclusion in Chronos-2 pretraining not confirmed).
+- 2026-10-11: Phase 3 — Chronos-2 pilot (8 origins) passed all resource gates (warm 0.045 s/origin,
+  +0.87 GB RSS); pretest inference for 396 origins took 17.9 s with 0 failures. Locked classical models and
+  LightGBM quantile models replayed for 2024-12-01..2025-12-31 (Dec-2024 refits reproduce validation
+  forecasts bit-for-bit). Calibration developed on 2025 (274 assessment origins) and locked:
+  LightGBM → quantile + past-only adjustment; Chronos-2 → native + adjustment; others → 90-path residual
+  intervals. **Phase 3 gate: passed for M8; M7 pretrained test inference is executed in Phase 4.**
