@@ -9,10 +9,10 @@ judged), **passed** (gate criteria met with evidence), **failed**, **blocked** (
 | M0 Freeze | **passed** | configs/protocol.yaml (SHA-256 5617534f…, commit cecece3), docs/analysis_plan.md, docs/assumptions.md | — |
 | M1 Environment & acquisition | **passed** | uv.lock; ISNE/NYIS/ERCO 59-partition API pulls (42,361/42,361 rows each, contracts + overlap re-checks passed); 11 bulk extracts; data/processed/data_manifest_snap_20261011.json | — |
 | M2 Quality & availability | **passed** | reports/data_quality_report.md; sql/01–04; region gate ISNE failed, NYIS failed, ERCO passed (selected); registry 1,734/1,734 eligible; 24 tests passed | — |
-| M3 Baselines & ridge | planned | — | M2 |
-| M4 Harmonic AR(1) | planned | — | M2 |
-| M5 LightGBM & selection | planned | — | M2–M4 |
-| M6 MLflow evidence | planned | — | M3–M5 |
+| M3 Baselines & ridge | **passed** | 3 baselines + 5 ridge configs, 2024 monthly replay; 48-step alignment and feature-lineage tests; metric fixtures (tests/test_metrics.py) | — |
+| M4 Harmonic AR(1) | **passed (qualified)** | 9 configs × 12 refits; all MLE converged; 4 near-unit-root fits rejected by the gate and replaced by the logged fallback; locked config had 0 failures | — |
+| M5 LightGBM & selection | **passed** | 8-config grid, ctx168 + demand-only ablations; champion LightGBM locked (configs/locked_selection.yaml, docs/selection_record.md) using origins ≤ 2024-12-30 | — |
+| M6 MLflow evidence | **passed** | SQLite + local artifacts; 28 child runs; evidence/mlflow_recovery_check_validation2024.json (artifact by run ID, hash, model reload max diff 0.0, DuckDB score = logged metric, shared denominators); UI bound to 127.0.0.1 | — |
 | M7 Chronos-2 | planned | — | M2, M5 |
 | M8 Uncertainty | planned | — | M3–M7 |
 | M9 Reliability & paired inference | planned | — | M8 |
@@ -37,3 +37,12 @@ judged), **passed** (gate criteria met with evidence), **failed**, **blocked** (
   region via the fixed order; registry/target keys reconcile (test_frozen_data); tests cover
   future-value invariance (DST and leap-day origins), DST calendar, maturity boundaries and bridge
   alignment (24 passed). No forecast performance computed. **Phase 1 passed.**
+- 2026-10-11: Phase 2 — 2024 validation executed for 3 baselines, 5 ridge, 9 harmonic-AR, 8 LightGBM
+  configs plus ctx168 and demand-only ablations (28 ledgers, 365 origins × 24 targets each). Champion
+  LightGBM `lightgbm-0ef50615` (MAE 2,746.7) locked; ridge 2,888.2; harmonic-AR 3,792.4; weekly 4,489.7.
+  MLflow recovery checks all passed. **Phase 2 passed.**
+- 2026-10-11: M7 preparation — pinned Chronos-2 weights downloaded (13.7 s) and verified
+  (SHA-256 ddcda3c7…4f42, 477,930,472 bytes, revision e19c427c…, license apache-2.0). Adapter tests
+  passed (native quantile mapping, finite/ordered outputs, solo = batched under later-origin mutation,
+  positive control with cross-learning detects sharing). Chronos Datasets contains ERCOT zone load
+  2004-01-01..2021-09-01 (possible region overlap; inclusion in Chronos-2 pretraining not confirmed).

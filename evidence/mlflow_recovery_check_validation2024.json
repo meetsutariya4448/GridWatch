@@ -1,0 +1,71 @@
+{
+ "stage": "validation2024",
+ "checks": [
+  {
+   "check": "lightgbm-0ef50615: forecast artifact recovered by run id, sha256 matches tag",
+   "passed": true,
+   "run_id": "415b055018b64788bc341ee829123444",
+   "sha256": "2df2e3ac5715d11b0f4d70a32873ada99f0726aa4f7eaec749dcf32cb2abe1cf"
+  },
+  {
+   "check": "lightgbm-0ef50615: recovered ledger equals local ledger",
+   "passed": true,
+   "rows": 17568
+  },
+  {
+   "check": "lightgbm-0ef50615: reloaded model reproduces stored predictions",
+   "passed": true,
+   "model_uri": "models:/m-4d9bda6c47c74f89b94842f3babe2c79",
+   "refit_origin": "2024-12-01 00:00:00+00:00",
+   "rows": 1488,
+   "max_abs_diff": 0.0
+  },
+  {
+   "check": "lightgbm-0ef50615: DuckDB recomputed MAE equals logged MLflow metric",
+   "passed": true,
+   "duckdb_mae": 2746.706347187446,
+   "mlflow_val_mae": 2746.706347187446,
+   "origins": 365,
+   "targets": 8760,
+   "duckdb_rmse": 3968.591228322063,
+   "mlflow_val_rmse": 3968.5912283220637
+  },
+  {
+   "check": "ridge-a6e54d00: forecast artifact recovered by run id, sha256 matches tag",
+   "passed": true,
+   "run_id": "701ec740d4234b40bad921ce684128b0",
+   "sha256": "26b6e69215695911d01c94b43770395376ea89df2604eb2176bdb4753137fdee"
+  },
+  {
+   "check": "ridge-a6e54d00: recovered ledger equals local ledger",
+   "passed": true,
+   "rows": 17568
+  },
+  {
+   "check": "ridge-a6e54d00: reloaded model reproduces stored predictions",
+   "passed": true,
+   "model_uri": "models:/m-60aeb73f724e402c80904d5e41146236",
+   "refit_origin": "2024-12-01 00:00:00+00:00",
+   "rows": 1488,
+   "max_abs_diff": 0.0
+  },
+  {
+   "check": "ridge-a6e54d00: DuckDB recomputed MAE equals logged MLflow metric",
+   "passed": true,
+   "duckdb_mae": 2888.197989112344,
+   "mlflow_val_mae": 2888.197989112344,
+   "origins": 365,
+   "targets": 8760,
+   "duckdb_rmse": 4028.017462806076,
+   "mlflow_val_rmse": 4028.017462806076
+  },
+  {
+   "check": "all ledgers share identical scored (origin, target) keys",
+   "passed": true,
+   "ledgers": 28,
+   "mismatches": []
+  }
+ ],
+ "run_index_rows": 30,
+ "all_passed": true
+}

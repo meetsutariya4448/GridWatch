@@ -1,0 +1,16 @@
+{
+ "file": "ercot/train-00000-of-00001.parquet",
+ "rows": 8,
+ "first": "2004-01-01T01:00:00.000000000",
+ "last": "2021-09-01T00:00:00.000000000",
+ "ids": [
+  "COAST",
+  "EAST",
+  "FAR_WEST",
+  "NORTH",
+  "NORTH_C",
+  "SOUTHERN",
+  "SOUTH_C",
+  "WEST"
+ ]
+}

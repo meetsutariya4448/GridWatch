@@ -136,10 +136,12 @@ class HarmonicAR1(BaseModel):
             params = res.params
             beta, phi = params[: ex.shape[1]], params[ex.shape[1]]
             conv = bool(res.mle_retvals.get("converged", False))
-            info.update({"converged": conv, "phi": float(phi), "llf": float(res.llf),
+            info.update({"converged": conv, "phi": float(phi), "phi_mle": float(phi), "llf": float(res.llf),
                          "warnings": sorted({str(w.category.__name__) for w in wlist})})
-            if not conv or not np.isfinite(params).all() or abs(phi) >= 0.999:
-                failure = "numerical_gate_failed"
+            if not conv or not np.isfinite(params).all():
+                failure = "numerical_gate_failed:not_converged_or_nonfinite"
+            elif abs(phi) >= 0.999:
+                failure = "numerical_gate_failed:near_unit_root"
             else:
                 from statsmodels.stats.diagnostic import acorr_ljungbox
                 lb = acorr_ljungbox(res.resid[1:], lags=[24], return_df=True)
