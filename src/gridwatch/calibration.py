@@ -160,3 +160,10 @@ def lock_choice(summary: pd.DataFrame, tol: float = 0.05) -> str:
         return ok.sort_values("wis").iloc[0]["variant"]
     s["maxerr"] = s[["err80", "err90"]].max(axis=1)
     return s.sort_values(["maxerr", "wis"]).iloc[0]["variant"]
+
+
+def repair_crossing(raw: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+    """Frozen monotone rearrangement: sort quantiles per row; returns (repaired, crossed_row_mask)."""
+    raw = np.asarray(raw, float)
+    crossed = (np.diff(raw, axis=1) < 0).any(axis=1)
+    return np.sort(raw, axis=1), crossed

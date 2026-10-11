@@ -1,0 +1,816 @@
+{
+ "checks": [
+  {
+   "check": "last_value mae",
+   "duckdb_or_recomputed": 9584.354395604398,
+   "reported": 9584.354395604396,
+   "passed": true
+  },
+  {
+   "check": "last_value rmse",
+   "duckdb_or_recomputed": 12453.166607409239,
+   "reported": 12453.16660740924,
+   "passed": true
+  },
+  {
+   "check": "last_value wape",
+   "duckdb_or_recomputed": 0.1593619317438288,
+   "reported": 0.1593619317438288,
+   "passed": true
+  },
+  {
+   "check": "last_value bias",
+   "duckdb_or_recomputed": 7920.353174603176,
+   "reported": 7920.353174603174,
+   "passed": true
+  },
+  {
+   "check": "last_value origins",
+   "duckdb_or_recomputed": 273,
+   "reported": 273,
+   "passed": true
+  },
+  {
+   "check": "last_value targets",
+   "duckdb_or_recomputed": 6552,
+   "reported": 6552,
+   "passed": true
+  },
+  {
+   "check": "daily_seasonal mae",
+   "duckdb_or_recomputed": 3569.3392857142862,
+   "reported": 3569.339285714286,
+   "passed": true
+  },
+  {
+   "check": "daily_seasonal rmse",
+   "duckdb_or_recomputed": 4862.319855525961,
+   "reported": 4862.319855525961,
+   "passed": true
+  },
+  {
+   "check": "daily_seasonal wape",
+   "duckdb_or_recomputed": 0.05934847357913216,
+   "reported": 0.0593484735791321,
+   "passed": true
+  },
+  {
+   "check": "daily_seasonal bias",
+   "duckdb_or_recomputed": -104.78495115995112,
+   "reported": -104.7849511599512,
+   "passed": true
+  },
+  {
+   "check": "daily_seasonal origins",
+   "duckdb_or_recomputed": 273,
+   "reported": 273,
+   "passed": true
+  },
+  {
+   "check": "daily_seasonal targets",
+   "duckdb_or_recomputed": 6552,
+   "reported": 6552,
+   "passed": true
+  },
+  {
+   "check": "weekly_seasonal mae",
+   "duckdb_or_recomputed": 4288.095543345543,
+   "reported": 4288.095543345544,
+   "passed": true
+  },
+  {
+   "check": "weekly_seasonal rmse",
+   "duckdb_or_recomputed": 5950.295596026946,
+   "reported": 5950.295596026946,
+   "passed": true
+  },
+  {
+   "check": "weekly_seasonal wape",
+   "duckdb_or_recomputed": 0.07129944919430913,
+   "reported": 0.0712994491943091,
+   "passed": true
+  },
+  {
+   "check": "weekly_seasonal bias",
+   "duckdb_or_recomputed": -417.4465811965813,
+   "reported": -417.4465811965812,
+   "passed": true
+  },
+  {
+   "check": "weekly_seasonal origins",
+   "duckdb_or_recomputed": 273,
+   "reported": 273,
+   "passed": true
+  },
+  {
+   "check": "weekly_seasonal targets",
+   "duckdb_or_recomputed": 6552,
+   "reported": 6552,
+   "passed": true
+  },
+  {
+   "check": "ridge mae",
+   "duckdb_or_recomputed": 2855.6155629810755,
+   "reported": 2855.6155629810755,
+   "passed": true
+  },
+  {
+   "check": "ridge rmse",
+   "duckdb_or_recomputed": 3887.2947844935416,
+   "reported": 3887.294784493542,
+   "passed": true
+  },
+  {
+   "check": "ridge wape",
+   "duckdb_or_recomputed": 0.04748117542931361,
+   "reported": 0.0474811754293136,
+   "passed": true
+  },
+  {
+   "check": "ridge bias",
+   "duckdb_or_recomputed": -249.23672159941,
+   "reported": -249.23672159940983,
+   "passed": true
+  },
+  {
+   "check": "ridge origins",
+   "duckdb_or_recomputed": 273,
+   "reported": 273,
+   "passed": true
+  },
+  {
+   "check": "ridge targets",
+   "duckdb_or_recomputed": 6552,
+   "reported": 6552,
+   "passed": true
+  },
+  {
+   "check": "harmonic_ar1 mae",
+   "duckdb_or_recomputed": 3725.991046789848,
+   "reported": 3725.991046789849,
+   "passed": true
+  },
+  {
+   "check": "harmonic_ar1 rmse",
+   "duckdb_or_recomputed": 5040.08174633694,
+   "reported": 5040.08174633694,
+   "passed": true
+  },
+  {
+   "check": "harmonic_ar1 wape",
+   "duckdb_or_recomputed": 0.061953169339080634,
+   "reported": 0.0619531693390806,
+   "passed": true
+  },
+  {
+   "check": "harmonic_ar1 bias",
+   "duckdb_or_recomputed": -468.4881378752535,
+   "reported": -468.4881378752535,
+   "passed": true
+  },
+  {
+   "check": "harmonic_ar1 origins",
+   "duckdb_or_recomputed": 273,
+   "reported": 273,
+   "passed": true
+  },
+  {
+   "check": "harmonic_ar1 targets",
+   "duckdb_or_recomputed": 6552,
+   "reported": 6552,
+   "passed": true
+  },
+  {
+   "check": "lightgbm mae",
+   "duckdb_or_recomputed": 2669.6555048624323,
+   "reported": 2669.6555048624323,
+   "passed": true
+  },
+  {
+   "check": "lightgbm rmse",
+   "duckdb_or_recomputed": 3713.308589504617,
+   "reported": 3713.308589504617,
+   "passed": true
+  },
+  {
+   "check": "lightgbm wape",
+   "duckdb_or_recomputed": 0.04438916183447275,
+   "reported": 0.0443891618344727,
+   "passed": true
+  },
+  {
+   "check": "lightgbm bias",
+   "duckdb_or_recomputed": -283.6482491441722,
+   "reported": -283.64824914417215,
+   "passed": true
+  },
+  {
+   "check": "lightgbm origins",
+   "duckdb_or_recomputed": 273,
+   "reported": 273,
+   "passed": true
+  },
+  {
+   "check": "lightgbm targets",
+   "duckdb_or_recomputed": 6552,
+   "reported": 6552,
+   "passed": true
+  },
+  {
+   "check": "lightgbm_demand_only mae",
+   "duckdb_or_recomputed": 2810.0227026754237,
+   "reported": 2810.0227026754237,
+   "passed": true
+  },
+  {
+   "check": "lightgbm_demand_only rmse",
+   "duckdb_or_recomputed": 3857.0798815455864,
+   "reported": 3857.079881545586,
+   "passed": true
+  },
+  {
+   "check": "lightgbm_demand_only wape",
+   "duckdb_or_recomputed": 0.04672308928264865,
+   "reported": 0.0467230892826486,
+   "passed": true
+  },
+  {
+   "check": "lightgbm_demand_only bias",
+   "duckdb_or_recomputed": -338.9707781094963,
+   "reported": -338.9707781094963,
+   "passed": true
+  },
+  {
+   "check": "lightgbm_demand_only origins",
+   "duckdb_or_recomputed": 273,
+   "reported": 273,
+   "passed": true
+  },
+  {
+   "check": "lightgbm_demand_only targets",
+   "duckdb_or_recomputed": 6552,
+   "reported": 6552,
+   "passed": true
+  },
+  {
+   "check": "chronos2 mae",
+   "duckdb_or_recomputed": 2772.789170410752,
+   "reported": 2772.7891704107524,
+   "passed": true
+  },
+  {
+   "check": "chronos2 rmse",
+   "duckdb_or_recomputed": 3811.4562735584504,
+   "reported": 3811.4562735584504,
+   "passed": true
+  },
+  {
+   "check": "chronos2 wape",
+   "duckdb_or_recomputed": 0.046103996187545085,
+   "reported": 0.046103996187545,
+   "passed": true
+  },
+  {
+   "check": "chronos2 bias",
+   "duckdb_or_recomputed": -429.1890518877824,
+   "reported": -429.1890518877823,
+   "passed": true
+  },
+  {
+   "check": "chronos2 origins",
+   "duckdb_or_recomputed": 273,
+   "reported": 273,
+   "passed": true
+  },
+  {
+   "check": "chronos2 targets",
+   "duckdb_or_recomputed": 6552,
+   "reported": 6552,
+   "passed": true
+  },
+  {
+   "check": "lightgbm-weekly_seasonal block7 estimate_diff",
+   "duckdb_or_recomputed": -1618.4400384831115,
+   "reported": -1618.4400384831115,
+   "passed": true
+  },
+  {
+   "check": "lightgbm-weekly_seasonal block7 estimate_rel",
+   "duckdb_or_recomputed": -0.3774263008189448,
+   "reported": -0.3774263008189448,
+   "passed": true
+  },
+  {
+   "check": "lightgbm-weekly_seasonal block7 ci_rel_low",
+   "duckdb_or_recomputed": -0.45218586920440657,
+   "reported": -0.4521858692044065,
+   "passed": true
+  },
+  {
+   "check": "lightgbm-weekly_seasonal block7 ci_rel_high",
+   "duckdb_or_recomputed": -0.29385426036263884,
+   "reported": -0.2938542603626388,
+   "passed": true
+  },
+  {
+   "check": "lightgbm-weekly_seasonal block7 ci_diff_low",
+   "duckdb_or_recomputed": -2235.063118759069,
+   "reported": -2235.0631187590693,
+   "passed": true
+  },
+  {
+   "check": "lightgbm-weekly_seasonal block7 ci_diff_high",
+   "duckdb_or_recomputed": -1103.0765005301907,
+   "reported": -1103.0765005301907,
+   "passed": true
+  },
+  {
+   "check": "chronos2-lightgbm block7 estimate_diff",
+   "duckdb_or_recomputed": 103.1336655483201,
+   "reported": 103.1336655483201,
+   "passed": true
+  },
+  {
+   "check": "chronos2-lightgbm block7 estimate_rel",
+   "duckdb_or_recomputed": 0.0386318254772855,
+   "reported": 0.0386318254772855,
+   "passed": true
+  },
+  {
+   "check": "chronos2-lightgbm block7 ci_rel_low",
+   "duckdb_or_recomputed": -0.026157922962683253,
+   "reported": -0.0261579229626832,
+   "passed": true
+  },
+  {
+   "check": "chronos2-lightgbm block7 ci_rel_high",
+   "duckdb_or_recomputed": 0.10924897096381084,
+   "reported": 0.1092489709638108,
+   "passed": true
+  },
+  {
+   "check": "chronos2-lightgbm block7 ci_diff_low",
+   "duckdb_or_recomputed": -74.16095767791883,
+   "reported": -74.16095767791883,
+   "passed": true
+  },
+  {
+   "check": "chronos2-lightgbm block7 ci_diff_high",
+   "duckdb_or_recomputed": 276.08890189484714,
+   "reported": 276.08890189484714,
+   "passed": true
+  },
+  {
+   "check": "lightgbm-weekly_seasonal block3 estimate_diff",
+   "duckdb_or_recomputed": -1618.4400384831115,
+   "reported": -1618.4400384831115,
+   "passed": true
+  },
+  {
+   "check": "lightgbm-weekly_seasonal block3 estimate_rel",
+   "duckdb_or_recomputed": -0.3774263008189448,
+   "reported": -0.3774263008189448,
+   "passed": true
+  },
+  {
+   "check": "lightgbm-weekly_seasonal block3 ci_rel_low",
+   "duckdb_or_recomputed": -0.4543061149593921,
+   "reported": -0.4543061149593921,
+   "passed": true
+  },
+  {
+   "check": "lightgbm-weekly_seasonal block3 ci_rel_high",
+   "duckdb_or_recomputed": -0.292978427230525,
+   "reported": -0.292978427230525,
+   "passed": true
+  },
+  {
+   "check": "lightgbm-weekly_seasonal block3 ci_diff_low",
+   "duckdb_or_recomputed": -2186.4458401769543,
+   "reported": -2186.4458401769543,
+   "passed": true
+  },
+  {
+   "check": "lightgbm-weekly_seasonal block3 ci_diff_high",
+   "duckdb_or_recomputed": -1133.0632257602542,
+   "reported": -1133.0632257602542,
+   "passed": true
+  },
+  {
+   "check": "chronos2-lightgbm block3 estimate_diff",
+   "duckdb_or_recomputed": 103.1336655483201,
+   "reported": 103.1336655483201,
+   "passed": true
+  },
+  {
+   "check": "chronos2-lightgbm block3 estimate_rel",
+   "duckdb_or_recomputed": 0.0386318254772855,
+   "reported": 0.0386318254772855,
+   "passed": true
+  },
+  {
+   "check": "chronos2-lightgbm block3 ci_rel_low",
+   "duckdb_or_recomputed": -0.021366649216956808,
+   "reported": -0.0213666492169568,
+   "passed": true
+  },
+  {
+   "check": "chronos2-lightgbm block3 ci_rel_high",
+   "duckdb_or_recomputed": 0.10505818495854069,
+   "reported": 0.1050581849585406,
+   "passed": true
+  },
+  {
+   "check": "chronos2-lightgbm block3 ci_diff_low",
+   "duckdb_or_recomputed": -61.04557508958745,
+   "reported": -61.04557508958745,
+   "passed": true
+  },
+  {
+   "check": "chronos2-lightgbm block3 ci_diff_high",
+   "duckdb_or_recomputed": 274.3295375520136,
+   "reported": 274.3295375520136,
+   "passed": true
+  },
+  {
+   "check": "lightgbm-weekly_seasonal block14 estimate_diff",
+   "duckdb_or_recomputed": -1618.4400384831115,
+   "reported": -1618.4400384831115,
+   "passed": true
+  },
+  {
+   "check": "lightgbm-weekly_seasonal block14 estimate_rel",
+   "duckdb_or_recomputed": -0.3774263008189448,
+   "reported": -0.3774263008189448,
+   "passed": true
+  },
+  {
+   "check": "lightgbm-weekly_seasonal block14 ci_rel_low",
+   "duckdb_or_recomputed": -0.4507040144432589,
+   "reported": -0.4507040144432589,
+   "passed": true
+  },
+  {
+   "check": "lightgbm-weekly_seasonal block14 ci_rel_high",
+   "duckdb_or_recomputed": -0.2952702069476527,
+   "reported": -0.2952702069476527,
+   "passed": true
+  },
+  {
+   "check": "lightgbm-weekly_seasonal block14 ci_diff_low",
+   "duckdb_or_recomputed": -2274.5921383753034,
+   "reported": -2274.592138375304,
+   "passed": true
+  },
+  {
+   "check": "lightgbm-weekly_seasonal block14 ci_diff_high",
+   "duckdb_or_recomputed": -1076.5662059831445,
+   "reported": -1076.5662059831443,
+   "passed": true
+  },
+  {
+   "check": "chronos2-lightgbm block14 estimate_diff",
+   "duckdb_or_recomputed": 103.1336655483201,
+   "reported": 103.1336655483201,
+   "passed": true
+  },
+  {
+   "check": "chronos2-lightgbm block14 estimate_rel",
+   "duckdb_or_recomputed": 0.0386318254772855,
+   "reported": 0.0386318254772855,
+   "passed": true
+  },
+  {
+   "check": "chronos2-lightgbm block14 ci_rel_low",
+   "duckdb_or_recomputed": -0.025053781964294922,
+   "reported": -0.0250537819642949,
+   "passed": true
+  },
+  {
+   "check": "chronos2-lightgbm block14 ci_rel_high",
+   "duckdb_or_recomputed": 0.1089508090037265,
+   "reported": 0.1089508090037267,
+   "passed": true
+  },
+  {
+   "check": "chronos2-lightgbm block14 ci_diff_low",
+   "duckdb_or_recomputed": -70.48959978434,
+   "reported": -70.48959978433955,
+   "passed": true
+  },
+  {
+   "check": "chronos2-lightgbm block14 ci_diff_high",
+   "duckdb_or_recomputed": 278.15270265632284,
+   "reported": 278.15270265632284,
+   "passed": true
+  },
+  {
+   "check": "lightgbm coverage80",
+   "duckdb_or_recomputed": 0.8141025641025641,
+   "reported": 0.8141025641025641,
+   "passed": true
+  },
+  {
+   "check": "lightgbm coverage90",
+   "duckdb_or_recomputed": 0.9125457875457875,
+   "reported": 0.9125457875457876,
+   "passed": true
+  },
+  {
+   "check": "lightgbm width80",
+   "duckdb_or_recomputed": 9044.884908633332,
+   "reported": 9044.884908633334,
+   "passed": true
+  },
+  {
+   "check": "lightgbm wis",
+   "duckdb_or_recomputed": 1330.4183887176716,
+   "reported": 1330.418388717668,
+   "passed": true
+  },
+  {
+   "check": "lightgbm targets",
+   "duckdb_or_recomputed": 6552,
+   "reported": 6552,
+   "passed": true
+  },
+  {
+   "check": "chronos2 coverage80",
+   "duckdb_or_recomputed": 0.8165445665445665,
+   "reported": 0.8165445665445665,
+   "passed": true
+  },
+  {
+   "check": "chronos2 coverage90",
+   "duckdb_or_recomputed": 0.9114774114774115,
+   "reported": 0.9114774114774116,
+   "passed": true
+  },
+  {
+   "check": "chronos2 width80",
+   "duckdb_or_recomputed": 9204.095890329289,
+   "reported": 9204.095890329289,
+   "passed": true
+  },
+  {
+   "check": "chronos2 wis",
+   "duckdb_or_recomputed": 1349.7518158577552,
+   "reported": 1349.7518158577534,
+   "passed": true
+  },
+  {
+   "check": "chronos2 targets",
+   "duckdb_or_recomputed": 6552,
+   "reported": 6552,
+   "passed": true
+  },
+  {
+   "check": "last_value coverage80",
+   "duckdb_or_recomputed": 0.7535103785103785,
+   "reported": 0.7535103785103785,
+   "passed": true
+  },
+  {
+   "check": "last_value coverage90",
+   "duckdb_or_recomputed": 0.8869047619047619,
+   "reported": 0.8869047619047619,
+   "passed": true
+  },
+  {
+   "check": "last_value width80",
+   "duckdb_or_recomputed": 13409.16163003663,
+   "reported": 13409.16163003663,
+   "passed": true
+  },
+  {
+   "check": "last_value wis",
+   "duckdb_or_recomputed": 3248.4174175824214,
+   "reported": 3248.417417582418,
+   "passed": true
+  },
+  {
+   "check": "last_value targets",
+   "duckdb_or_recomputed": 6552,
+   "reported": 6552,
+   "passed": true
+  },
+  {
+   "check": "daily_seasonal coverage80",
+   "duckdb_or_recomputed": 0.8145604395604396,
+   "reported": 0.8145604395604396,
+   "passed": true
+  },
+  {
+   "check": "daily_seasonal coverage90",
+   "duckdb_or_recomputed": 0.9186507936507936,
+   "reported": 0.9186507936507936,
+   "passed": true
+  },
+  {
+   "check": "daily_seasonal width80",
+   "duckdb_or_recomputed": 12729.441544566545,
+   "reported": 12729.441544566544,
+   "passed": true
+  },
+  {
+   "check": "daily_seasonal wis",
+   "duckdb_or_recomputed": 1868.8718864468774,
+   "reported": 1868.8718864468867,
+   "passed": true
+  },
+  {
+   "check": "daily_seasonal targets",
+   "duckdb_or_recomputed": 6552,
+   "reported": 6552,
+   "passed": true
+  },
+  {
+   "check": "weekly_seasonal coverage80",
+   "duckdb_or_recomputed": 0.8075396825396826,
+   "reported": 0.8075396825396826,
+   "passed": true
+  },
+  {
+   "check": "weekly_seasonal coverage90",
+   "duckdb_or_recomputed": 0.9108669108669109,
+   "reported": 0.9108669108669109,
+   "passed": true
+  },
+  {
+   "check": "weekly_seasonal width80",
+   "duckdb_or_recomputed": 14918.521978021978,
+   "reported": 14918.521978021978,
+   "passed": true
+  },
+  {
+   "check": "weekly_seasonal wis",
+   "duckdb_or_recomputed": 2288.8010012209975,
+   "reported": 2288.801001221001,
+   "passed": true
+  },
+  {
+   "check": "weekly_seasonal targets",
+   "duckdb_or_recomputed": 6552,
+   "reported": 6552,
+   "passed": true
+  },
+  {
+   "check": "ridge coverage80",
+   "duckdb_or_recomputed": 0.8179181929181929,
+   "reported": 0.8179181929181929,
+   "passed": true
+  },
+  {
+   "check": "ridge coverage90",
+   "duckdb_or_recomputed": 0.9107142857142857,
+   "reported": 0.9107142857142856,
+   "passed": true
+  },
+  {
+   "check": "ridge width80",
+   "duckdb_or_recomputed": 9842.322389212757,
+   "reported": 9842.322389212784,
+   "passed": true
+  },
+  {
+   "check": "ridge wis",
+   "duckdb_or_recomputed": 1480.9302478888683,
+   "reported": 1480.930247888862,
+   "passed": true
+  },
+  {
+   "check": "ridge targets",
+   "duckdb_or_recomputed": 6552,
+   "reported": 6552,
+   "passed": true
+  },
+  {
+   "check": "harmonic_ar1 coverage80",
+   "duckdb_or_recomputed": 0.770909645909646,
+   "reported": 0.770909645909646,
+   "passed": true
+  },
+  {
+   "check": "harmonic_ar1 coverage90",
+   "duckdb_or_recomputed": 0.8876678876678876,
+   "reported": 0.8876678876678876,
+   "passed": true
+  },
+  {
+   "check": "harmonic_ar1 width80",
+   "duckdb_or_recomputed": 11855.852703383118,
+   "reported": 11855.852703383174,
+   "passed": true
+  },
+  {
+   "check": "harmonic_ar1 wis",
+   "duckdb_or_recomputed": 1896.866018595995,
+   "reported": 1896.866018595992,
+   "passed": true
+  },
+  {
+   "check": "harmonic_ar1 targets",
+   "duckdb_or_recomputed": 6552,
+   "reported": 6552,
+   "passed": true
+  },
+  {
+   "check": "lightgbm_demand_only coverage80",
+   "duckdb_or_recomputed": 0.8208180708180708,
+   "reported": 0.8208180708180708,
+   "passed": true
+  },
+  {
+   "check": "lightgbm_demand_only coverage90",
+   "duckdb_or_recomputed": 0.9155982905982906,
+   "reported": 0.9155982905982906,
+   "passed": true
+  },
+  {
+   "check": "lightgbm_demand_only width80",
+   "duckdb_or_recomputed": 9887.70110649519,
+   "reported": 9887.701106495271,
+   "passed": true
+  },
+  {
+   "check": "lightgbm_demand_only wis",
+   "duckdb_or_recomputed": 1467.4626843527856,
+   "reported": 1467.4626843527822,
+   "passed": true
+  },
+  {
+   "check": "lightgbm_demand_only targets",
+   "duckdb_or_recomputed": 6552,
+   "reported": 6552,
+   "passed": true
+  },
+  {
+   "check": "memo quotes 2,670",
+   "duckdb_or_recomputed": true,
+   "reported": true,
+   "passed": true
+  },
+  {
+   "check": "memo quotes 4,288",
+   "duckdb_or_recomputed": true,
+   "reported": true,
+   "passed": true
+  },
+  {
+   "check": "memo quotes 2,773",
+   "duckdb_or_recomputed": true,
+   "reported": true,
+   "passed": true
+  },
+  {
+   "check": "memo quotes 37.7%",
+   "duckdb_or_recomputed": true,
+   "reported": true,
+   "passed": true
+  },
+  {
+   "check": "memo quotes 29.4%",
+   "duckdb_or_recomputed": true,
+   "reported": true,
+   "passed": true
+  },
+  {
+   "check": "memo quotes 45.2%",
+   "duckdb_or_recomputed": true,
+   "reported": true,
+   "passed": true
+  },
+  {
+   "check": "memo quotes 3.9%",
+   "duckdb_or_recomputed": true,
+   "reported": true,
+   "passed": true
+  },
+  {
+   "check": "memo quotes \u22122.6%",
+   "duckdb_or_recomputed": true,
+   "reported": true,
+   "passed": true
+  },
+  {
+   "check": "memo quotes 10.9%",
+   "duckdb_or_recomputed": true,
+   "reported": true,
+   "passed": true
+  },
+  {
+   "check": "memo quotes 81.4%",
+   "duckdb_or_recomputed": true,
+   "reported": true,
+   "passed": true
+  },
+  {
+   "check": "memo quotes 91.3%",
+   "duckdb_or_recomputed": true,
+   "reported": true,
+   "passed": true
+  }
+ ],
+ "all_passed": true,
+ "n_checks": 135
+}

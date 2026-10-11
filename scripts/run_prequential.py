@@ -18,6 +18,7 @@ import pandas as pd
 import yaml
 
 from gridwatch import data, tracking
+from gridwatch.calibration import repair_crossing
 from gridwatch.backtest import run_backtest
 from gridwatch.config import CONFIG_DIR, REPORTS, file_sha256, protocol
 from gridwatch.experiment import FORECASTS, build_store, evaluate, log_run, save_ledger, timed
@@ -93,8 +94,7 @@ def main():
         raw = np.column_stack([qledgers[q]["point"].to_numpy() for q in qs])
         for j, q in enumerate(qs):
             base[f"q{q:.2f}_raw"] = raw[:, j]
-        crossing = (np.diff(raw, axis=1) < 0).any(axis=1)
-        rep = np.sort(raw, axis=1)
+        rep, crossing = repair_crossing(raw)
         for j, q in enumerate(qs):
             base[f"q{q:.2f}"] = rep[:, j]
         base["point"] = base["q0.50"]
