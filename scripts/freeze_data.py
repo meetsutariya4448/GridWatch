@@ -3,7 +3,7 @@ import json
 
 import pandas as pd
 
-from gridwatch.config import DATA_PROCESSED, DATA_RAW, file_sha256, protocol, protocol_hash
+from gridwatch.config import DATA_PROCESSED, DATA_RAW, ROOT, file_sha256, protocol, protocol_hash
 
 SNAP = "snap_20261011"
 proto = protocol()
@@ -29,6 +29,9 @@ api_dir = DATA_RAW / "eia_api" / SNAP / selected
 raw_files = sorted(api_dir.glob("part_*.json"))
 reg = pd.read_parquet(DATA_PROCESSED / f"origins_{selected}_{SNAP}.parquet")
 reg.to_csv(DATA_PROCESSED / f"origins_{selected}_{SNAP}.csv", index=False)
+(ROOT / "reports" / "tables").mkdir(parents=True, exist_ok=True)
+pd.read_csv(DATA_PROCESSED / f"monthly_domains_{selected}.csv").to_csv(
+    ROOT / "reports" / "tables" / f"{selected.lower()}_monthly_source_domains.csv", index=False)
 manifest = {
     "protocol_sha256": protocol_hash(),
     "snapshot_id": SNAP,

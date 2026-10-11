@@ -1,0 +1,799 @@
+{
+ "summary": {
+  "rebuild_root": "scratchpad clone (fresh uv env from uv.lock, frozen data/raw, pinned weight cache, no .env/AWS)",
+  "tolerances": {
+   "chronos2_abs_mwh": 1.0,
+   "classical_rel": 1e-06,
+   "classical_abs": 1e-08,
+   "scores_rel": 1e-06,
+   "scores_abs": 1e-08
+  },
+  "items": 91,
+  "passed": 91,
+  "failed": [],
+  "by_kind": {
+   "data": {
+    "size": 8,
+    "sum": 8
+   },
+   "forecast": {
+    "size": 61,
+    "sum": 61
+   },
+   "intervals": {
+    "size": 2,
+    "sum": 2
+   },
+   "lock": {
+    "size": 2,
+    "sum": 2
+   },
+   "table": {
+    "size": 18,
+    "sum": 18
+   }
+  }
+ },
+ "items": [
+  {
+   "kind": "data",
+   "item": "origins_ERCO_snap_20261011.parquet",
+   "passed": true,
+   "method": "sha256 exact"
+  },
+  {
+   "kind": "data",
+   "item": "origins_ISNE_snap_20261011.parquet",
+   "passed": true,
+   "method": "sha256 exact"
+  },
+  {
+   "kind": "data",
+   "item": "origins_NYIS_snap_20261011.parquet",
+   "passed": true,
+   "method": "sha256 exact"
+  },
+  {
+   "kind": "data",
+   "item": "source_demand_ERCO_snap_20261011.parquet",
+   "passed": true,
+   "method": "sha256 exact"
+  },
+  {
+   "kind": "data",
+   "item": "source_demand_ISNE_snap_20261011.parquet",
+   "passed": true,
+   "method": "sha256 exact"
+  },
+  {
+   "kind": "data",
+   "item": "source_demand_NYIS_snap_20261011.parquet",
+   "passed": true,
+   "method": "sha256 exact"
+  },
+  {
+   "kind": "data",
+   "item": "origins_ERCO_snap_20261011.csv",
+   "passed": true,
+   "method": "sha256 exact"
+  },
+  {
+   "kind": "data",
+   "item": "data manifest selection/counts/hashes",
+   "passed": true,
+   "method": "exact fields"
+  },
+  {
+   "kind": "lock",
+   "item": "locked_selection.yaml",
+   "passed": true,
+   "method": "exact decision fields"
+  },
+  {
+   "kind": "lock",
+   "item": "locked_calibration.yaml",
+   "passed": true,
+   "method": "exact decision fields"
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/pilot2025/chronos2-e19c427c.parquet",
+   "passed": true,
+   "rows": 384,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/pretest/chronos2-e19c427c.parquet",
+   "passed": true,
+   "rows": 19008,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/pretest/daily_seasonal.parquet",
+   "passed": true,
+   "rows": 19008,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/pretest/harmonic_ar1.parquet",
+   "passed": true,
+   "rows": 19008,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/pretest/last_value.parquet",
+   "passed": true,
+   "rows": 19008,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/pretest/lightgbm.parquet",
+   "passed": true,
+   "rows": 19008,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/pretest/lightgbm_demand_only.parquet",
+   "passed": true,
+   "rows": 19008,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/pretest/lightgbm_q0.05.parquet",
+   "passed": true,
+   "rows": 19008,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/pretest/lightgbm_q0.10.parquet",
+   "passed": true,
+   "rows": 19008,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/pretest/lightgbm_q0.50.parquet",
+   "passed": true,
+   "rows": 19008,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/pretest/lightgbm_q0.90.parquet",
+   "passed": true,
+   "rows": 19008,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/pretest/lightgbm_q0.95.parquet",
+   "passed": true,
+   "rows": 19008,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/pretest/lightgbm_quantile.parquet",
+   "passed": true,
+   "rows": 19008,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/pretest/ridge.parquet",
+   "passed": true,
+   "rows": 19008,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/pretest/weekly_seasonal.parquet",
+   "passed": true,
+   "rows": 19008,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/sensitivity_delay48/chronos2-e19c427c.parquet",
+   "passed": true,
+   "rows": 19656,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/sensitivity_delay48/daily_seasonal.parquet",
+   "passed": true,
+   "rows": 19656,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/sensitivity_delay48/lightgbm.parquet",
+   "passed": true,
+   "rows": 19656,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/sensitivity_delay48/weekly_seasonal.parquet",
+   "passed": true,
+   "rows": 19656,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/test/chronos2-e19c427c.parquet",
+   "passed": true,
+   "rows": 13104,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/test/daily_seasonal.parquet",
+   "passed": true,
+   "rows": 13104,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/test/harmonic_ar1.parquet",
+   "passed": true,
+   "rows": 13104,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/test/last_value.parquet",
+   "passed": true,
+   "rows": 13104,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/test/lightgbm.parquet",
+   "passed": true,
+   "rows": 13104,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/test/lightgbm_demand_only.parquet",
+   "passed": true,
+   "rows": 13104,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/test/lightgbm_q0.05.parquet",
+   "passed": true,
+   "rows": 13104,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/test/lightgbm_q0.10.parquet",
+   "passed": true,
+   "rows": 13104,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/test/lightgbm_q0.50.parquet",
+   "passed": true,
+   "rows": 13104,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/test/lightgbm_q0.90.parquet",
+   "passed": true,
+   "rows": 13104,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/test/lightgbm_q0.95.parquet",
+   "passed": true,
+   "rows": 13104,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/test/lightgbm_quantile.parquet",
+   "passed": true,
+   "rows": 13104,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/test/ridge.parquet",
+   "passed": true,
+   "rows": 13104,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/test/weekly_seasonal.parquet",
+   "passed": true,
+   "rows": 13104,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/daily_seasonal-d3b4a260.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/harmonic_ar1-095fa7b7.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/harmonic_ar1-5b272460.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/harmonic_ar1-806d6408.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/harmonic_ar1-9f7c44bc.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/harmonic_ar1-a274a0f9.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/harmonic_ar1-aba94b3f.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/harmonic_ar1-c7820583.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/harmonic_ar1-ca778f0b.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/harmonic_ar1-e31354dd.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/last_value-90ef42fd.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/lightgbm-0ef50615.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/lightgbm-2b76e6dd.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/lightgbm-530cfba2.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/lightgbm-700fe723.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/lightgbm-902fe429.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/lightgbm-a1006a8d.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/lightgbm-b55e021f.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/lightgbm-da275c9b.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/lightgbm-e44dfc3c.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/lightgbm_demand_only-a7273ed4.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/ridge-4c9a6080.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/ridge-5f552086.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/ridge-6bc2681d.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/ridge-743936ad.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/ridge-7ba34f5e.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/ridge-a6e54d00.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "forecast",
+   "item": "artifacts/forecasts/validation2024/weekly_seasonal-9ed9b254.parquet",
+   "passed": true,
+   "rows": 17568,
+   "keys_exact": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "intervals",
+   "item": "intervals_calibration2025.parquet",
+   "passed": true,
+   "rows": 192720,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "intervals",
+   "item": "intervals_test2026.parquet",
+   "passed": true,
+   "rows": 144144,
+   "max_abs_diff": 0.0
+  },
+  {
+   "kind": "table",
+   "item": "calibration2025_assessment_by_step.csv",
+   "passed": true,
+   "shape": [
+    528,
+    23
+   ],
+   "max_abs_diff": 0.0,
+   "excluded_columns": null
+  },
+  {
+   "kind": "table",
+   "item": "calibration2025_assessment_summary.csv",
+   "passed": true,
+   "shape": [
+    22,
+    22
+   ],
+   "max_abs_diff": 0.0,
+   "excluded_columns": null
+  },
+  {
+   "kind": "table",
+   "item": "calibration2025_burnin_summary.csv",
+   "passed": true,
+   "shape": [
+    22,
+    22
+   ],
+   "max_abs_diff": 0.0,
+   "excluded_columns": null
+  },
+  {
+   "kind": "table",
+   "item": "drift_monthly_mean_demand.csv",
+   "passed": true,
+   "shape": [
+    58,
+    3
+   ],
+   "max_abs_diff": 0.0,
+   "excluded_columns": null
+  },
+  {
+   "kind": "table",
+   "item": "erco_monthly_source_domains.csv",
+   "passed": true,
+   "shape": [
+    59,
+    10
+   ],
+   "max_abs_diff": 0.0,
+   "excluded_columns": null
+  },
+  {
+   "kind": "table",
+   "item": "interval_windows_calibration2025.csv",
+   "passed": true,
+   "shape": [
+    7300,
+    6
+   ],
+   "max_abs_diff": 0.0,
+   "excluded_columns": null
+  },
+  {
+   "kind": "table",
+   "item": "interval_windows_test2026.csv",
+   "passed": true,
+   "shape": [
+    5460,
+    6
+   ],
+   "max_abs_diff": 0.0,
+   "excluded_columns": null
+  },
+  {
+   "kind": "table",
+   "item": "test2026_contrasts.csv",
+   "passed": true,
+   "shape": [
+    60,
+    20
+   ],
+   "max_abs_diff": 0.0,
+   "excluded_columns": null
+  },
+  {
+   "kind": "table",
+   "item": "test2026_daily_scores.csv",
+   "passed": true,
+   "shape": [
+    2184,
+    10
+   ],
+   "max_abs_diff": 0.0,
+   "excluded_columns": null
+  },
+  {
+   "kind": "table",
+   "item": "test2026_interval_by_month.csv",
+   "passed": true,
+   "shape": [
+    198,
+    23
+   ],
+   "max_abs_diff": 0.0,
+   "excluded_columns": null
+  },
+  {
+   "kind": "table",
+   "item": "test2026_interval_by_step.csv",
+   "passed": true,
+   "shape": [
+    528,
+    23
+   ],
+   "max_abs_diff": 0.0,
+   "excluded_columns": null
+  },
+  {
+   "kind": "table",
+   "item": "test2026_interval_summary_all_variants.csv",
+   "passed": true,
+   "shape": [
+    22,
+    22
+   ],
+   "max_abs_diff": 0.0,
+   "excluded_columns": null
+  },
+  {
+   "kind": "table",
+   "item": "test2026_leave_one_month_out.csv",
+   "passed": true,
+   "shape": [
+    18,
+    3
+   ],
+   "max_abs_diff": 0.0,
+   "excluded_columns": null
+  },
+  {
+   "kind": "table",
+   "item": "test2026_locked_interval_metrics.csv",
+   "passed": true,
+   "shape": [
+    8,
+    18
+   ],
+   "max_abs_diff": 0.0,
+   "excluded_columns": null
+  },
+  {
+   "kind": "table",
+   "item": "test2026_monthly_scores.csv",
+   "passed": true,
+   "shape": [
+    72,
+    5
+   ],
+   "max_abs_diff": 0.0,
+   "excluded_columns": null
+  },
+  {
+   "kind": "table",
+   "item": "test2026_point_metrics.csv",
+   "passed": true,
+   "shape": [
+    8,
+    13
+   ],
+   "max_abs_diff": 0.0,
+   "excluded_columns": null
+  },
+  {
+   "kind": "table",
+   "item": "test2026_slices.csv",
+   "passed": true,
+   "shape": [
+    552,
+    12
+   ],
+   "max_abs_diff": 0.0,
+   "excluded_columns": null
+  },
+  {
+   "kind": "table",
+   "item": "validation2024_candidates.csv",
+   "passed": true,
+   "shape": [
+    25,
+    20
+   ],
+   "max_abs_diff": 0.0,
+   "excluded_columns": "runtime/run-id columns"
+  }
+ ]
+}

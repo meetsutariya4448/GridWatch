@@ -1,5 +1,8 @@
 # Assumptions and their status
 
+Final statuses are maintained in [sources_licenses_assumptions.md](sources_licenses_assumptions.md); the table below is the
+M0 snapshot written before data acquisition.
+
 Status values: **assumed** (study rule, not verifiable here), **to verify** (gate pending),
 **verified** (executed evidence linked), **failed**, **unresolved**.
 
