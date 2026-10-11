@@ -1,0 +1,41 @@
+{
+ "stage": "pilot2025",
+ "origins": 8,
+ "first_origin": "2025-01-15 00:00:00+00:00",
+ "last_origin": "2025-11-15 00:00:00+00:00",
+ "load_seconds": 3.0318666250004753,
+ "first_call_seconds": 0.07487362500069139,
+ "warm_mean_seconds": 0.04478247014282845,
+ "warm_p95_seconds": 0.04604168749974633,
+ "warm_max_seconds": 0.04608424999969429,
+ "total_inference_seconds": 0.38835091600049054,
+ "rss_before_load_bytes": 146145280,
+ "rss_after_load_bytes": 519733248,
+ "peak_rss_sampled_bytes": 1013956608,
+ "ru_maxrss_bytes": 1015988224,
+ "additional_rss_bytes": 867811328,
+ "failures": [],
+ "ledger": "artifacts/forecasts/pilot2025/chronos2-e19c427c.parquet",
+ "ledger_sha256": "c4043956506c4503b675ac33b099ed73feeafd0925fbedc7c0d06f0b68ba44fb",
+ "env": {
+  "device": "cpu",
+  "dtype": "float32",
+  "torch_threads": 4,
+  "batch_size": 1,
+  "torch": "2.14.1",
+  "cache_bytes": 477940699,
+  "weight_sha256": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42",
+  "revision": "e19c427c73837c00b5e932da5fbfede2929677ce",
+  "context": 504,
+  "prediction_length": 48
+ },
+ "finished_at_utc": "2026-10-11T19:09:03.999991+00:00",
+ "projection": {
+  "origins": 669,
+  "projected_hours": 0.009164260875153528,
+  "gate_additional_rss_ok": true,
+  "gate_warm_seconds_ok": true,
+  "gate_total_hours_ok": true,
+  "all_gates_ok": true
+ }
+}
