@@ -6,9 +6,9 @@ judged), **passed** (gate criteria met with evidence), **failed**, **blocked** (
 
 | Milestone | Status | Evidence | Unresolved dependencies |
 |---|---|---|---|
-| M0 Freeze | executing | configs/protocol.yaml, docs/analysis_plan.md | — |
-| M1 Environment & acquisition | executing | pyproject.toml, uv.lock | EIA API key (DEMO_KEY quota exhausted) |
-| M2 Quality & availability | planned | — | M1 |
+| M0 Freeze | **passed** | configs/protocol.yaml (SHA-256 5617534f…, commit cecece3), docs/analysis_plan.md, docs/assumptions.md | — |
+| M1 Environment & acquisition | **passed** | uv.lock; ISNE/NYIS/ERCO 59-partition API pulls (42,361/42,361 rows each, contracts + overlap re-checks passed); 11 bulk extracts; data/processed/data_manifest_snap_20261011.json | — |
+| M2 Quality & availability | **passed** | reports/data_quality_report.md; sql/01–04; region gate ISNE failed, NYIS failed, ERCO passed (selected); registry 1,734/1,734 eligible; 24 tests passed | — |
 | M3 Baselines & ridge | planned | — | M2 |
 | M4 Harmonic AR(1) | planned | — | M2 |
 | M5 LightGBM & selection | planned | — | M2–M4 |
@@ -28,3 +28,12 @@ judged), **passed** (gate criteria met with evidence), **failed**, **blocked** (
   `libomp` (D2); 100-tree L1 training probe on 5,000 synthetic rows succeeded in 0.21 s.
 - 2026-10-11: EIA DEMO_KEY returned HTTP 429 (limit 10, retry-after 19,718 s): the planned
   59-partition API acquisition requires a free personal key in `.env`.
+- 2026-10-11: personal EIA key added by the user to `.env`; API acquisition executed for ISNE, NYIS,
+  ERCO (61 requests each). Region gate: ISNE failed (3 null hours → 2024 eligible origins 94.0%),
+  NYIS failed (11 zero hours), ERCO passed and was selected under the fixed preference (D4).
+- 2026-10-11: API vs bulk reconciliation for ERCO: 41,960/42,361 exact value matches; 401 differing
+  hours are not ±1 h shifts (value discrepancies between products, documented). DST offsets verified.
+- 2026-10-11: Phase 1 gate review — frozen manifests/config exist; region gate passed for the selected
+  region via the fixed order; registry/target keys reconcile (test_frozen_data); tests cover
+  future-value invariance (DST and leap-day origins), DST calendar, maturity boundaries and bridge
+  alignment (24 passed). No forecast performance computed. **Phase 1 passed.**

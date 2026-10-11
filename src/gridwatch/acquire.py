@@ -257,16 +257,25 @@ BULK_COLS = ["Balancing Authority", "Data Date", "Hour Number", "Local Time at E
              "Demand (MW) (Adjusted)"]
 
 
-def fetch_bulk_extract(url: str, respondent: str, out_dir: Path, keep_national: bool = False) -> dict:
-    """Stream one national six-month CSV, hash it, keep only one respondent's rows."""
+def fetch_bulk_extract(url: str, respondents, out_dir: Path, keep_national: bool = False) -> dict:
+    """Stream one national six-month CSV, hash it, keep only the given respondents' rows.
+
+    Returns {respondent: manifest}. Existing verified extracts are resumed."""
+    if isinstance(respondents, str):
+        respondents = [respondents]
     out_dir.mkdir(parents=True, exist_ok=True)
     name = url.rsplit("/", 1)[-1]
-    ext_path = out_dir / f"{respondent}_{name}"
-    man_path = out_dir / f"{respondent}_{name}.manifest.json"
-    if man_path.exists() and ext_path.exists():
-        man = json.loads(man_path.read_text())
-        if file_sha256(ext_path) == man["extract_sha256"]:
-            return {**man, "resumed": True}
+    result, todo = {}, []
+    for resp in respondents:
+        ext_path, man_path = out_dir / f"{resp}_{name}", out_dir / f"{resp}_{name}.manifest.json"
+        if man_path.exists() and ext_path.exists():
+            man = json.loads(man_path.read_text())
+            if file_sha256(ext_path) == man["extract_sha256"]:
+                result[resp] = {**man, "resumed": True}
+                continue
+        todo.append(resp)
+    if not todo:
+        return result
     t0 = datetime.now(timezone.utc)
     tmp = out_dir / (name + ".part")
     with requests.get(url, stream=True, timeout=120) as r:
@@ -277,27 +286,33 @@ def fetch_bulk_extract(url: str, respondent: str, out_dir: Path, keep_national: 
                 fh.write(chunk)
     national_sha = file_sha256(tmp)
     national_bytes = tmp.stat().st_size
+    kept = {resp: [] for resp in todo}
     with open(tmp, newline="", encoding="utf-8-sig") as fh:
         reader = csv.reader(fh)
         header = next(reader)
         idx = header.index("Balancing Authority")
-        kept = [row for row in reader if row and row[idx] == respondent]
-    buf = io.StringIO()
-    w = csv.writer(buf, lineterminator="\n")
-    w.writerow(header)
-    w.writerows(kept)
-    ext_path.write_text(buf.getvalue())
+        for row in reader:
+            if row and row[idx] in kept:
+                kept[row[idx]].append(row)
     if keep_national:
         tmp.rename(out_dir / name)
     else:
         tmp.unlink()
-    man = {"url": url, "retrieved_at_utc": t0.isoformat(), "last_modified": last_mod,
-           "national_sha256": national_sha, "national_bytes": national_bytes,
-           "national_retained": keep_national, "respondent": respondent, "extract_rows": len(kept),
-           "extract_file": ext_path.name, "extract_sha256": file_sha256(ext_path), "header": header,
-           "resumed": False}
-    man_path.write_text(json.dumps(man, indent=1))
-    return man
+    for resp in todo:
+        ext_path, man_path = out_dir / f"{resp}_{name}", out_dir / f"{resp}_{name}.manifest.json"
+        buf = io.StringIO()
+        w = csv.writer(buf, lineterminator="\n")
+        w.writerow(header)
+        w.writerows(kept[resp])
+        ext_path.write_text(buf.getvalue())
+        man = {"url": url, "retrieved_at_utc": t0.isoformat(), "last_modified": last_mod,
+               "national_sha256": national_sha, "national_bytes": national_bytes,
+               "national_retained": keep_national, "respondent": resp, "extract_rows": len(kept[resp]),
+               "extract_file": ext_path.name, "extract_sha256": file_sha256(ext_path), "header": header,
+               "resumed": False}
+        man_path.write_text(json.dumps(man, indent=1))
+        result[resp] = man
+    return result
 
 
 def load_bulk_extracts(respondent: str) -> pd.DataFrame:

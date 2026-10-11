@@ -1,0 +1,3339 @@
+{
+ "respondent": "ERCO",
+ "snapshot_id": "snap_20261011",
+ "local_timezone": "America/Chicago",
+ "grid_and_keys": {
+  "expected_slots": 42361,
+  "returned_rows": 42361,
+  "distinct_keys": 42361,
+  "duplicate_keys": 0,
+  "conflicting_duplicate_keys": 0,
+  "absent_slots": 0,
+  "extra_keys": 0
+ },
+ "status_counts": {
+  "valid": 42361
+ },
+ "invalid_runs": [],
+ "unit_strings": [
+  "megawatthours"
+ ],
+ "respondent_names": [
+  "Electric Reliability Council of Texas, Inc."
+ ],
+ "unit_or_authority_break": false,
+ "bulk": {
+  "rows": 46296,
+  "duplicate_utc_keys": 0,
+  "files": [
+   "EIA930_BALANCE_2021_Jul_Dec.csv",
+   "EIA930_BALANCE_2022_Jan_Jun.csv",
+   "EIA930_BALANCE_2022_Jul_Dec.csv",
+   "EIA930_BALANCE_2023_Jan_Jun.csv",
+   "EIA930_BALANCE_2023_Jul_Dec.csv",
+   "EIA930_BALANCE_2024_Jan_Jun.csv",
+   "EIA930_BALANCE_2024_Jul_Dec.csv",
+   "EIA930_BALANCE_2025_Jan_Jun.csv",
+   "EIA930_BALANCE_2025_Jul_Dec.csv",
+   "EIA930_BALANCE_2026_Jan_Jun.csv",
+   "EIA930_BALANCE_2026_Jul_Dec.csv"
+  ]
+ },
+ "api_vs_bulk": {
+  "api_rows": 42361.0,
+  "joined_rows": 42361.0,
+  "api_rows_without_bulk_row": 0.0,
+  "equal_to_demand_mw": 41959.0,
+  "equal_to_demand_adjusted": 41960.0,
+  "both_null_adjusted": 0.0,
+  "differ_from_adjusted": 401.0,
+  "bulk_imputed_flags": 24.0,
+  "max_abs_diff_adjusted": 2523.0
+ },
+ "api_vs_bulk_differences": [
+  {
+   "hour_end_utc": "2024-08-26 06:00:00+00:00",
+   "value_source": "58057",
+   "demand_mw": "58055.0",
+   "demand_adjusted": "58055.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-08-26 07:00:00+00:00",
+   "value_source": "55457",
+   "demand_mw": "55456.0",
+   "demand_adjusted": "55456.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-08-26 18:00:00+00:00",
+   "value_source": "69532",
+   "demand_mw": "69534.0",
+   "demand_adjusted": "69534.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-08-26 19:00:00+00:00",
+   "value_source": "72176",
+   "demand_mw": "72178.0",
+   "demand_adjusted": "72178.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-08-27 01:00:00+00:00",
+   "value_source": "70337",
+   "demand_mw": "70336.0",
+   "demand_adjusted": "70336.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-23 06:00:00+00:00",
+   "value_source": "47161",
+   "demand_mw": "46361.0",
+   "demand_adjusted": "46361.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-23 07:00:00+00:00",
+   "value_source": "45694",
+   "demand_mw": "44542.0",
+   "demand_adjusted": "44542.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-23 08:00:00+00:00",
+   "value_source": "44009",
+   "demand_mw": "42954.0",
+   "demand_adjusted": "42954.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-23 09:00:00+00:00",
+   "value_source": "42901",
+   "demand_mw": "42246.0",
+   "demand_adjusted": "42246.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-23 10:00:00+00:00",
+   "value_source": "42735",
+   "demand_mw": "42281.0",
+   "demand_adjusted": "42281.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-23 11:00:00+00:00",
+   "value_source": "43706",
+   "demand_mw": "43521.0",
+   "demand_adjusted": "43521.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-23 12:00:00+00:00",
+   "value_source": "46068",
+   "demand_mw": "45921.0",
+   "demand_adjusted": "45921.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-23 13:00:00+00:00",
+   "value_source": "47056",
+   "demand_mw": "46953.0",
+   "demand_adjusted": "46953.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-23 14:00:00+00:00",
+   "value_source": "48127",
+   "demand_mw": "47327.0",
+   "demand_adjusted": "47327.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-23 15:00:00+00:00",
+   "value_source": "51053",
+   "demand_mw": "49217.0",
+   "demand_adjusted": "49217.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-23 16:00:00+00:00",
+   "value_source": "52805",
+   "demand_mw": "51998.0",
+   "demand_adjusted": "51998.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-23 17:00:00+00:00",
+   "value_source": "55397",
+   "demand_mw": "54957.0",
+   "demand_adjusted": "54957.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-23 18:00:00+00:00",
+   "value_source": "58638",
+   "demand_mw": "58300.0",
+   "demand_adjusted": "58300.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-23 19:00:00+00:00",
+   "value_source": "62072",
+   "demand_mw": "61677.0",
+   "demand_adjusted": "61677.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-23 20:00:00+00:00",
+   "value_source": "64994",
+   "demand_mw": "64607.0",
+   "demand_adjusted": "64607.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-23 21:00:00+00:00",
+   "value_source": "67056",
+   "demand_mw": "66690.0",
+   "demand_adjusted": "66690.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-23 22:00:00+00:00",
+   "value_source": "67970",
+   "demand_mw": "67662.0",
+   "demand_adjusted": "67662.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-23 23:00:00+00:00",
+   "value_source": "66593",
+   "demand_mw": "66419.0",
+   "demand_adjusted": "66419.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 00:00:00+00:00",
+   "value_source": "63214",
+   "demand_mw": "63118.0",
+   "demand_adjusted": "63118.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 01:00:00+00:00",
+   "value_source": "61769",
+   "demand_mw": "61565.0",
+   "demand_adjusted": "61565.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 02:00:00+00:00",
+   "value_source": "61007",
+   "demand_mw": "60448.0",
+   "demand_adjusted": "60448.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 03:00:00+00:00",
+   "value_source": "57909",
+   "demand_mw": "57591.0",
+   "demand_adjusted": "57591.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 04:00:00+00:00",
+   "value_source": "54383",
+   "demand_mw": "54144.0",
+   "demand_adjusted": "54144.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 05:00:00+00:00",
+   "value_source": "50915",
+   "demand_mw": "50474.0",
+   "demand_adjusted": "50474.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 06:00:00+00:00",
+   "value_source": "47847",
+   "demand_mw": "47651.0",
+   "demand_adjusted": "47651.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 07:00:00+00:00",
+   "value_source": "46073",
+   "demand_mw": "45755.0",
+   "demand_adjusted": "45755.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 08:00:00+00:00",
+   "value_source": "44286",
+   "demand_mw": "43966.0",
+   "demand_adjusted": "43966.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 09:00:00+00:00",
+   "value_source": "43665",
+   "demand_mw": "43123.0",
+   "demand_adjusted": "43123.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 10:00:00+00:00",
+   "value_source": "43739",
+   "demand_mw": "43103.0",
+   "demand_adjusted": "43103.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 11:00:00+00:00",
+   "value_source": "44682",
+   "demand_mw": "44431.0",
+   "demand_adjusted": "44431.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 12:00:00+00:00",
+   "value_source": "47040",
+   "demand_mw": "46902.0",
+   "demand_adjusted": "46902.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 13:00:00+00:00",
+   "value_source": "48122",
+   "demand_mw": "47998.0",
+   "demand_adjusted": "47998.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 14:00:00+00:00",
+   "value_source": "48884",
+   "demand_mw": "48456.0",
+   "demand_adjusted": "48456.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 15:00:00+00:00",
+   "value_source": "51694",
+   "demand_mw": "50354.0",
+   "demand_adjusted": "50354.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 16:00:00+00:00",
+   "value_source": "54150",
+   "demand_mw": "52686.0",
+   "demand_adjusted": "52686.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 17:00:00+00:00",
+   "value_source": "56260",
+   "demand_mw": "55327.0",
+   "demand_adjusted": "55327.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 18:00:00+00:00",
+   "value_source": "59212",
+   "demand_mw": "58271.0",
+   "demand_adjusted": "58271.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 19:00:00+00:00",
+   "value_source": "62515",
+   "demand_mw": "61546.0",
+   "demand_adjusted": "61546.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 20:00:00+00:00",
+   "value_source": "64887",
+   "demand_mw": "63952.0",
+   "demand_adjusted": "63952.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 21:00:00+00:00",
+   "value_source": "66249",
+   "demand_mw": "65713.0",
+   "demand_adjusted": "65713.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 22:00:00+00:00",
+   "value_source": "67378",
+   "demand_mw": "66965.0",
+   "demand_adjusted": "66965.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-24 23:00:00+00:00",
+   "value_source": "66421",
+   "demand_mw": "66228.0",
+   "demand_adjusted": "66228.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 00:00:00+00:00",
+   "value_source": "63427",
+   "demand_mw": "63369.0",
+   "demand_adjusted": "63369.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 01:00:00+00:00",
+   "value_source": "61643",
+   "demand_mw": "61421.0",
+   "demand_adjusted": "61421.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 02:00:00+00:00",
+   "value_source": "59743",
+   "demand_mw": "59585.0",
+   "demand_adjusted": "59585.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 03:00:00+00:00",
+   "value_source": "57452",
+   "demand_mw": "57178.0",
+   "demand_adjusted": "57178.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 04:00:00+00:00",
+   "value_source": "54341",
+   "demand_mw": "53881.0",
+   "demand_adjusted": "53881.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 05:00:00+00:00",
+   "value_source": "50907",
+   "demand_mw": "50418.0",
+   "demand_adjusted": "50418.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 06:00:00+00:00",
+   "value_source": "48403",
+   "demand_mw": "47625.0",
+   "demand_adjusted": "47625.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 07:00:00+00:00",
+   "value_source": "46390",
+   "demand_mw": "45605.0",
+   "demand_adjusted": "45605.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 08:00:00+00:00",
+   "value_source": "44830",
+   "demand_mw": "44186.0",
+   "demand_adjusted": "44186.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 09:00:00+00:00",
+   "value_source": "43779",
+   "demand_mw": "43394.0",
+   "demand_adjusted": "43394.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 10:00:00+00:00",
+   "value_source": "44046",
+   "demand_mw": "43423.0",
+   "demand_adjusted": "43423.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 11:00:00+00:00",
+   "value_source": "44863",
+   "demand_mw": "44651.0",
+   "demand_adjusted": "44651.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 12:00:00+00:00",
+   "value_source": "47123",
+   "demand_mw": "46950.0",
+   "demand_adjusted": "46950.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 13:00:00+00:00",
+   "value_source": "48076",
+   "demand_mw": "48001.0",
+   "demand_adjusted": "48001.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 14:00:00+00:00",
+   "value_source": "48893",
+   "demand_mw": "48501.0",
+   "demand_adjusted": "48501.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 15:00:00+00:00",
+   "value_source": "52857",
+   "demand_mw": "50568.0",
+   "demand_adjusted": "50568.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 16:00:00+00:00",
+   "value_source": "55214",
+   "demand_mw": "53470.0",
+   "demand_adjusted": "53470.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 17:00:00+00:00",
+   "value_source": "57034",
+   "demand_mw": "56296.0",
+   "demand_adjusted": "56296.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 18:00:00+00:00",
+   "value_source": "59298",
+   "demand_mw": "58981.0",
+   "demand_adjusted": "58981.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 19:00:00+00:00",
+   "value_source": "62234",
+   "demand_mw": "61882.0",
+   "demand_adjusted": "61882.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 20:00:00+00:00",
+   "value_source": "64965",
+   "demand_mw": "64303.0",
+   "demand_adjusted": "64303.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 21:00:00+00:00",
+   "value_source": "66847",
+   "demand_mw": "66383.0",
+   "demand_adjusted": "66383.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 22:00:00+00:00",
+   "value_source": "67649",
+   "demand_mw": "67220.0",
+   "demand_adjusted": "67220.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-25 23:00:00+00:00",
+   "value_source": "66141",
+   "demand_mw": "65931.0",
+   "demand_adjusted": "65931.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 00:00:00+00:00",
+   "value_source": "61930",
+   "demand_mw": "61866.0",
+   "demand_adjusted": "61866.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 01:00:00+00:00",
+   "value_source": "59670",
+   "demand_mw": "59474.0",
+   "demand_adjusted": "59474.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 02:00:00+00:00",
+   "value_source": "58270",
+   "demand_mw": "58115.0",
+   "demand_adjusted": "58115.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 03:00:00+00:00",
+   "value_source": "56557",
+   "demand_mw": "56118.0",
+   "demand_adjusted": "56118.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 04:00:00+00:00",
+   "value_source": "53989",
+   "demand_mw": "53680.0",
+   "demand_adjusted": "53680.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 05:00:00+00:00",
+   "value_source": "51206",
+   "demand_mw": "51011.0",
+   "demand_adjusted": "51011.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 06:00:00+00:00",
+   "value_source": "48653",
+   "demand_mw": "48359.0",
+   "demand_adjusted": "48359.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 07:00:00+00:00",
+   "value_source": "46605",
+   "demand_mw": "46140.0",
+   "demand_adjusted": "46140.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 08:00:00+00:00",
+   "value_source": "45044",
+   "demand_mw": "44475.0",
+   "demand_adjusted": "44475.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 09:00:00+00:00",
+   "value_source": "44053",
+   "demand_mw": "43312.0",
+   "demand_adjusted": "43312.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 10:00:00+00:00",
+   "value_source": "43286",
+   "demand_mw": "42642.0",
+   "demand_adjusted": "42642.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 11:00:00+00:00",
+   "value_source": "43169",
+   "demand_mw": "42711.0",
+   "demand_adjusted": "42711.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 12:00:00+00:00",
+   "value_source": "43481",
+   "demand_mw": "43340.0",
+   "demand_adjusted": "43340.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 13:00:00+00:00",
+   "value_source": "44290",
+   "demand_mw": "44189.0",
+   "demand_adjusted": "44189.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 14:00:00+00:00",
+   "value_source": "45681",
+   "demand_mw": "45250.0",
+   "demand_adjusted": "45250.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 15:00:00+00:00",
+   "value_source": "50068",
+   "demand_mw": "47545.0",
+   "demand_adjusted": "47545.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 16:00:00+00:00",
+   "value_source": "52022",
+   "demand_mw": "50437.0",
+   "demand_adjusted": "50437.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 17:00:00+00:00",
+   "value_source": "54068",
+   "demand_mw": "53217.0",
+   "demand_adjusted": "53217.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 18:00:00+00:00",
+   "value_source": "56422",
+   "demand_mw": "56117.0",
+   "demand_adjusted": "56117.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 19:00:00+00:00",
+   "value_source": "59171",
+   "demand_mw": "58977.0",
+   "demand_adjusted": "58977.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 20:00:00+00:00",
+   "value_source": "61569",
+   "demand_mw": "61362.0",
+   "demand_adjusted": "61362.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 21:00:00+00:00",
+   "value_source": "63267",
+   "demand_mw": "63095.0",
+   "demand_adjusted": "63095.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 22:00:00+00:00",
+   "value_source": "64110",
+   "demand_mw": "63604.0",
+   "demand_adjusted": "63604.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-26 23:00:00+00:00",
+   "value_source": "62466",
+   "demand_mw": "62304.0",
+   "demand_adjusted": "62304.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 00:00:00+00:00",
+   "value_source": "58781",
+   "demand_mw": "58657.0",
+   "demand_adjusted": "58657.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 01:00:00+00:00",
+   "value_source": "56805",
+   "demand_mw": "56693.0",
+   "demand_adjusted": "56693.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 02:00:00+00:00",
+   "value_source": "55012",
+   "demand_mw": "54684.0",
+   "demand_adjusted": "54684.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 03:00:00+00:00",
+   "value_source": "53646",
+   "demand_mw": "53432.0",
+   "demand_adjusted": "53432.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 04:00:00+00:00",
+   "value_source": "51334",
+   "demand_mw": "51166.0",
+   "demand_adjusted": "51166.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 05:00:00+00:00",
+   "value_source": "48701",
+   "demand_mw": "48521.0",
+   "demand_adjusted": "48521.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 06:00:00+00:00",
+   "value_source": "46241",
+   "demand_mw": "46120.0",
+   "demand_adjusted": "46120.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 07:00:00+00:00",
+   "value_source": "44677",
+   "demand_mw": "44074.0",
+   "demand_adjusted": "44074.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 08:00:00+00:00",
+   "value_source": "43205",
+   "demand_mw": "42613.0",
+   "demand_adjusted": "42613.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 09:00:00+00:00",
+   "value_source": "41846",
+   "demand_mw": "41586.0",
+   "demand_adjusted": "41586.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 10:00:00+00:00",
+   "value_source": "41278",
+   "demand_mw": "40910.0",
+   "demand_adjusted": "40910.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 11:00:00+00:00",
+   "value_source": "40902",
+   "demand_mw": "40609.0",
+   "demand_adjusted": "40609.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 12:00:00+00:00",
+   "value_source": "41319",
+   "demand_mw": "40874.0",
+   "demand_adjusted": "40874.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 13:00:00+00:00",
+   "value_source": "41790",
+   "demand_mw": "41558.0",
+   "demand_adjusted": "41558.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 14:00:00+00:00",
+   "value_source": "43440",
+   "demand_mw": "42734.0",
+   "demand_adjusted": "42734.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 15:00:00+00:00",
+   "value_source": "47477",
+   "demand_mw": "45353.0",
+   "demand_adjusted": "45353.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 16:00:00+00:00",
+   "value_source": "50060",
+   "demand_mw": "48264.0",
+   "demand_adjusted": "48264.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 17:00:00+00:00",
+   "value_source": "52860",
+   "demand_mw": "51610.0",
+   "demand_adjusted": "51610.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 18:00:00+00:00",
+   "value_source": "55764",
+   "demand_mw": "54984.0",
+   "demand_adjusted": "54984.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 19:00:00+00:00",
+   "value_source": "58461",
+   "demand_mw": "58253.0",
+   "demand_adjusted": "58253.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 20:00:00+00:00",
+   "value_source": "61317",
+   "demand_mw": "61085.0",
+   "demand_adjusted": "61085.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 21:00:00+00:00",
+   "value_source": "63407",
+   "demand_mw": "63148.0",
+   "demand_adjusted": "63148.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 22:00:00+00:00",
+   "value_source": "64426",
+   "demand_mw": "64234.0",
+   "demand_adjusted": "64234.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-27 23:00:00+00:00",
+   "value_source": "63820",
+   "demand_mw": "63705.0",
+   "demand_adjusted": "63705.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 00:00:00+00:00",
+   "value_source": "61206",
+   "demand_mw": "61173.0",
+   "demand_adjusted": "61173.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 01:00:00+00:00",
+   "value_source": "60097",
+   "demand_mw": "59891.0",
+   "demand_adjusted": "59891.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 02:00:00+00:00",
+   "value_source": "58962",
+   "demand_mw": "58393.0",
+   "demand_adjusted": "58393.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 03:00:00+00:00",
+   "value_source": "56341",
+   "demand_mw": "56052.0",
+   "demand_adjusted": "56052.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 04:00:00+00:00",
+   "value_source": "53319",
+   "demand_mw": "52924.0",
+   "demand_adjusted": "52924.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 05:00:00+00:00",
+   "value_source": "50171",
+   "demand_mw": "49829.0",
+   "demand_adjusted": "49829.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 06:00:00+00:00",
+   "value_source": "47395",
+   "demand_mw": "46987.0",
+   "demand_adjusted": "46987.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 07:00:00+00:00",
+   "value_source": "45312",
+   "demand_mw": "44962.0",
+   "demand_adjusted": "44962.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 08:00:00+00:00",
+   "value_source": "44147",
+   "demand_mw": "43655.0",
+   "demand_adjusted": "43655.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 09:00:00+00:00",
+   "value_source": "43462",
+   "demand_mw": "43106.0",
+   "demand_adjusted": "43106.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 10:00:00+00:00",
+   "value_source": "43611",
+   "demand_mw": "43347.0",
+   "demand_adjusted": "43347.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 11:00:00+00:00",
+   "value_source": "45061",
+   "demand_mw": "44839.0",
+   "demand_adjusted": "44839.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 12:00:00+00:00",
+   "value_source": "47578",
+   "demand_mw": "47391.0",
+   "demand_adjusted": "47391.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 13:00:00+00:00",
+   "value_source": "48661",
+   "demand_mw": "48515.0",
+   "demand_adjusted": "48515.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 14:00:00+00:00",
+   "value_source": "49296",
+   "demand_mw": "49024.0",
+   "demand_adjusted": "49024.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 15:00:00+00:00",
+   "value_source": "51733",
+   "demand_mw": "50608.0",
+   "demand_adjusted": "50608.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 16:00:00+00:00",
+   "value_source": "55081",
+   "demand_mw": "53028.0",
+   "demand_adjusted": "53028.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 17:00:00+00:00",
+   "value_source": "57081",
+   "demand_mw": "55578.0",
+   "demand_adjusted": "55578.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 18:00:00+00:00",
+   "value_source": "59238",
+   "demand_mw": "58326.0",
+   "demand_adjusted": "58326.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 19:00:00+00:00",
+   "value_source": "61684",
+   "demand_mw": "61071.0",
+   "demand_adjusted": "61071.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 20:00:00+00:00",
+   "value_source": "63719",
+   "demand_mw": "63370.0",
+   "demand_adjusted": "63370.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 21:00:00+00:00",
+   "value_source": "65329",
+   "demand_mw": "64978.0",
+   "demand_adjusted": "64978.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 22:00:00+00:00",
+   "value_source": "66206",
+   "demand_mw": "65863.0",
+   "demand_adjusted": "65863.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-28 23:00:00+00:00",
+   "value_source": "65621",
+   "demand_mw": "65278.0",
+   "demand_adjusted": "65278.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 00:00:00+00:00",
+   "value_source": "63603",
+   "demand_mw": "63557.0",
+   "demand_adjusted": "63557.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 01:00:00+00:00",
+   "value_source": "62812",
+   "demand_mw": "62753.0",
+   "demand_adjusted": "62753.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 02:00:00+00:00",
+   "value_source": "61308",
+   "demand_mw": "60923.0",
+   "demand_adjusted": "60923.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 03:00:00+00:00",
+   "value_source": "58894",
+   "demand_mw": "58638.0",
+   "demand_adjusted": "58638.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 04:00:00+00:00",
+   "value_source": "55844",
+   "demand_mw": "55559.0",
+   "demand_adjusted": "55559.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 05:00:00+00:00",
+   "value_source": "52912",
+   "demand_mw": "52476.0",
+   "demand_adjusted": "52476.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 06:00:00+00:00",
+   "value_source": "50559",
+   "demand_mw": "49919.0",
+   "demand_adjusted": "49919.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 07:00:00+00:00",
+   "value_source": "48642",
+   "demand_mw": "48195.0",
+   "demand_adjusted": "48195.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 08:00:00+00:00",
+   "value_source": "47433",
+   "demand_mw": "46901.0",
+   "demand_adjusted": "46901.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 09:00:00+00:00",
+   "value_source": "46710",
+   "demand_mw": "46347.0",
+   "demand_adjusted": "46347.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 10:00:00+00:00",
+   "value_source": "47206",
+   "demand_mw": "46674.0",
+   "demand_adjusted": "46674.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 11:00:00+00:00",
+   "value_source": "48478",
+   "demand_mw": "48200.0",
+   "demand_adjusted": "48200.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 12:00:00+00:00",
+   "value_source": "50910",
+   "demand_mw": "50742.0",
+   "demand_adjusted": "50742.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 13:00:00+00:00",
+   "value_source": "51997",
+   "demand_mw": "51727.0",
+   "demand_adjusted": "51727.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 14:00:00+00:00",
+   "value_source": "52435",
+   "demand_mw": "52156.0",
+   "demand_adjusted": "52156.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 15:00:00+00:00",
+   "value_source": "54668",
+   "demand_mw": "53909.0",
+   "demand_adjusted": "53909.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 16:00:00+00:00",
+   "value_source": "57031",
+   "demand_mw": "55866.0",
+   "demand_adjusted": "55866.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 17:00:00+00:00",
+   "value_source": "58746",
+   "demand_mw": "57874.0",
+   "demand_adjusted": "57874.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 18:00:00+00:00",
+   "value_source": "60513",
+   "demand_mw": "59905.0",
+   "demand_adjusted": "59905.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 19:00:00+00:00",
+   "value_source": "61992",
+   "demand_mw": "61646.0",
+   "demand_adjusted": "61646.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 20:00:00+00:00",
+   "value_source": "63668",
+   "demand_mw": "62961.0",
+   "demand_adjusted": "62961.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 21:00:00+00:00",
+   "value_source": "64612",
+   "demand_mw": "64121.0",
+   "demand_adjusted": "64121.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 22:00:00+00:00",
+   "value_source": "65240",
+   "demand_mw": "64918.0",
+   "demand_adjusted": "64918.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-29 23:00:00+00:00",
+   "value_source": "64827",
+   "demand_mw": "64518.0",
+   "demand_adjusted": "64518.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 00:00:00+00:00",
+   "value_source": "63019",
+   "demand_mw": "62891.0",
+   "demand_adjusted": "62891.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 01:00:00+00:00",
+   "value_source": "62700",
+   "demand_mw": "62608.0",
+   "demand_adjusted": "62608.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 02:00:00+00:00",
+   "value_source": "61363",
+   "demand_mw": "61105.0",
+   "demand_adjusted": "61105.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 03:00:00+00:00",
+   "value_source": "59062",
+   "demand_mw": "58926.0",
+   "demand_adjusted": "58926.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 04:00:00+00:00",
+   "value_source": "56103",
+   "demand_mw": "55922.0",
+   "demand_adjusted": "55922.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 05:00:00+00:00",
+   "value_source": "52983",
+   "demand_mw": "52681.0",
+   "demand_adjusted": "52681.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 06:00:00+00:00",
+   "value_source": "50576",
+   "demand_mw": "50063.0",
+   "demand_adjusted": "50063.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 07:00:00+00:00",
+   "value_source": "48653",
+   "demand_mw": "48287.0",
+   "demand_adjusted": "48287.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 08:00:00+00:00",
+   "value_source": "47300",
+   "demand_mw": "46959.0",
+   "demand_adjusted": "46959.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 09:00:00+00:00",
+   "value_source": "46909",
+   "demand_mw": "46375.0",
+   "demand_adjusted": "46375.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 10:00:00+00:00",
+   "value_source": "47388",
+   "demand_mw": "46759.0",
+   "demand_adjusted": "46759.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 11:00:00+00:00",
+   "value_source": "48812",
+   "demand_mw": "48435.0",
+   "demand_adjusted": "48435.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 12:00:00+00:00",
+   "value_source": "51255",
+   "demand_mw": "51050.0",
+   "demand_adjusted": "51050.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 13:00:00+00:00",
+   "value_source": "52610",
+   "demand_mw": "52224.0",
+   "demand_adjusted": "52224.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 14:00:00+00:00",
+   "value_source": "53697",
+   "demand_mw": "52827.0",
+   "demand_adjusted": "52827.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 15:00:00+00:00",
+   "value_source": "55798",
+   "demand_mw": "54485.0",
+   "demand_adjusted": "54485.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 16:00:00+00:00",
+   "value_source": "57866",
+   "demand_mw": "56520.0",
+   "demand_adjusted": "56520.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 17:00:00+00:00",
+   "value_source": "59398",
+   "demand_mw": "58723.0",
+   "demand_adjusted": "58723.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 18:00:00+00:00",
+   "value_source": "61525",
+   "demand_mw": "60931.0",
+   "demand_adjusted": "60931.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 19:00:00+00:00",
+   "value_source": "63137",
+   "demand_mw": "62751.0",
+   "demand_adjusted": "62751.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 20:00:00+00:00",
+   "value_source": "64614",
+   "demand_mw": "64157.0",
+   "demand_adjusted": "64157.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 21:00:00+00:00",
+   "value_source": "65855",
+   "demand_mw": "65474.0",
+   "demand_adjusted": "65474.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 22:00:00+00:00",
+   "value_source": "66554",
+   "demand_mw": "66046.0",
+   "demand_adjusted": "66046.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-30 23:00:00+00:00",
+   "value_source": "65801",
+   "demand_mw": "65406.0",
+   "demand_adjusted": "65406.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 00:00:00+00:00",
+   "value_source": "63254",
+   "demand_mw": "63174.0",
+   "demand_adjusted": "63174.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 01:00:00+00:00",
+   "value_source": "62453",
+   "demand_mw": "62300.0",
+   "demand_adjusted": "62300.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 02:00:00+00:00",
+   "value_source": "61721",
+   "demand_mw": "61397.0",
+   "demand_adjusted": "61397.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 03:00:00+00:00",
+   "value_source": "60121",
+   "demand_mw": "59572.0",
+   "demand_adjusted": "59572.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 04:00:00+00:00",
+   "value_source": "57349",
+   "demand_mw": "56640.0",
+   "demand_adjusted": "56640.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 05:00:00+00:00",
+   "value_source": "54548",
+   "demand_mw": "53806.0",
+   "demand_adjusted": "53806.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 06:00:00+00:00",
+   "value_source": "51620",
+   "demand_mw": "51223.0",
+   "demand_adjusted": "51223.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 07:00:00+00:00",
+   "value_source": "50462",
+   "demand_mw": "49455.0",
+   "demand_adjusted": "49455.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 08:00:00+00:00",
+   "value_source": "49165",
+   "demand_mw": "48220.0",
+   "demand_adjusted": "48220.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 09:00:00+00:00",
+   "value_source": "48436",
+   "demand_mw": "47256.0",
+   "demand_adjusted": "47256.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 10:00:00+00:00",
+   "value_source": "47823",
+   "demand_mw": "46940.0",
+   "demand_adjusted": "46940.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 11:00:00+00:00",
+   "value_source": "48497",
+   "demand_mw": "48142.0",
+   "demand_adjusted": "48142.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 12:00:00+00:00",
+   "value_source": "50106",
+   "demand_mw": "49982.0",
+   "demand_adjusted": "49982.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 13:00:00+00:00",
+   "value_source": "50963",
+   "demand_mw": "50826.0",
+   "demand_adjusted": "50826.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 14:00:00+00:00",
+   "value_source": "51142",
+   "demand_mw": "50908.0",
+   "demand_adjusted": "50908.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 15:00:00+00:00",
+   "value_source": "53371",
+   "demand_mw": "51574.0",
+   "demand_adjusted": "51574.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 16:00:00+00:00",
+   "value_source": "54227",
+   "demand_mw": "52443.0",
+   "demand_adjusted": "52443.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 17:00:00+00:00",
+   "value_source": "53887",
+   "demand_mw": "53276.0",
+   "demand_adjusted": "53276.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 18:00:00+00:00",
+   "value_source": "54836",
+   "demand_mw": "54465.0",
+   "demand_adjusted": "54465.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 19:00:00+00:00",
+   "value_source": "56298",
+   "demand_mw": "56078.0",
+   "demand_adjusted": "56078.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 20:00:00+00:00",
+   "value_source": "57700",
+   "demand_mw": "57408.0",
+   "demand_adjusted": "57408.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 21:00:00+00:00",
+   "value_source": "58648",
+   "demand_mw": "58474.0",
+   "demand_adjusted": "58474.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 22:00:00+00:00",
+   "value_source": "59373",
+   "demand_mw": "59187.0",
+   "demand_adjusted": "59187.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-10-31 23:00:00+00:00",
+   "value_source": "58380",
+   "demand_mw": "58256.0",
+   "demand_adjusted": "58256.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 00:00:00+00:00",
+   "value_source": "55832",
+   "demand_mw": "55754.0",
+   "demand_adjusted": "55754.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 01:00:00+00:00",
+   "value_source": "54335",
+   "demand_mw": "54131.0",
+   "demand_adjusted": "54131.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 02:00:00+00:00",
+   "value_source": "53324",
+   "demand_mw": "52811.0",
+   "demand_adjusted": "52811.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 03:00:00+00:00",
+   "value_source": "52347",
+   "demand_mw": "51893.0",
+   "demand_adjusted": "51893.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 04:00:00+00:00",
+   "value_source": "50009",
+   "demand_mw": "49640.0",
+   "demand_adjusted": "49640.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 05:00:00+00:00",
+   "value_source": "47568",
+   "demand_mw": "47053.0",
+   "demand_adjusted": "47053.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 06:00:00+00:00",
+   "value_source": "45303",
+   "demand_mw": "44868.0",
+   "demand_adjusted": "44868.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 07:00:00+00:00",
+   "value_source": "43689",
+   "demand_mw": "43111.0",
+   "demand_adjusted": "43111.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 08:00:00+00:00",
+   "value_source": "42773",
+   "demand_mw": "41939.0",
+   "demand_adjusted": "41939.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 09:00:00+00:00",
+   "value_source": "41995",
+   "demand_mw": "41408.0",
+   "demand_adjusted": "41408.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 10:00:00+00:00",
+   "value_source": "41893",
+   "demand_mw": "41535.0",
+   "demand_adjusted": "41535.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 11:00:00+00:00",
+   "value_source": "42877",
+   "demand_mw": "42692.0",
+   "demand_adjusted": "42692.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 12:00:00+00:00",
+   "value_source": "44992",
+   "demand_mw": "44885.0",
+   "demand_adjusted": "44885.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 13:00:00+00:00",
+   "value_source": "46525",
+   "demand_mw": "46399.0",
+   "demand_adjusted": "46399.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 14:00:00+00:00",
+   "value_source": "47276",
+   "demand_mw": "47044.0",
+   "demand_adjusted": "47044.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 15:00:00+00:00",
+   "value_source": "49305",
+   "demand_mw": "48599.0",
+   "demand_adjusted": "48599.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 16:00:00+00:00",
+   "value_source": "50582",
+   "demand_mw": "49706.0",
+   "demand_adjusted": "49706.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 17:00:00+00:00",
+   "value_source": "51943",
+   "demand_mw": "50665.0",
+   "demand_adjusted": "50665.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 18:00:00+00:00",
+   "value_source": "52833",
+   "demand_mw": "51645.0",
+   "demand_adjusted": "51645.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 19:00:00+00:00",
+   "value_source": "53138",
+   "demand_mw": "52646.0",
+   "demand_adjusted": "52646.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 20:00:00+00:00",
+   "value_source": "53772",
+   "demand_mw": "53509.0",
+   "demand_adjusted": "53509.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 21:00:00+00:00",
+   "value_source": "54386",
+   "demand_mw": "53951.0",
+   "demand_adjusted": "53951.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 22:00:00+00:00",
+   "value_source": "54605",
+   "demand_mw": "54168.0",
+   "demand_adjusted": "54168.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-01 23:00:00+00:00",
+   "value_source": "54175",
+   "demand_mw": "54058.0",
+   "demand_adjusted": "54058.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 00:00:00+00:00",
+   "value_source": "53747",
+   "demand_mw": "53672.0",
+   "demand_adjusted": "53672.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 01:00:00+00:00",
+   "value_source": "53673",
+   "demand_mw": "53615.0",
+   "demand_adjusted": "53615.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 02:00:00+00:00",
+   "value_source": "53184",
+   "demand_mw": "52970.0",
+   "demand_adjusted": "52970.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 03:00:00+00:00",
+   "value_source": "52058",
+   "demand_mw": "51767.0",
+   "demand_adjusted": "51767.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 04:00:00+00:00",
+   "value_source": "50181",
+   "demand_mw": "49995.0",
+   "demand_adjusted": "49995.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 05:00:00+00:00",
+   "value_source": "48352",
+   "demand_mw": "48132.0",
+   "demand_adjusted": "48132.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 06:00:00+00:00",
+   "value_source": "46259",
+   "demand_mw": "46023.0",
+   "demand_adjusted": "46023.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 07:00:00+00:00",
+   "value_source": "44741",
+   "demand_mw": "44602.0",
+   "demand_adjusted": "44602.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 08:00:00+00:00",
+   "value_source": "43652",
+   "demand_mw": "43390.0",
+   "demand_adjusted": "43390.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 09:00:00+00:00",
+   "value_source": "43038",
+   "demand_mw": "42791.0",
+   "demand_adjusted": "42791.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 10:00:00+00:00",
+   "value_source": "42760",
+   "demand_mw": "42551.0",
+   "demand_adjusted": "42551.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 11:00:00+00:00",
+   "value_source": "43152",
+   "demand_mw": "42973.0",
+   "demand_adjusted": "42973.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 12:00:00+00:00",
+   "value_source": "43936",
+   "demand_mw": "43872.0",
+   "demand_adjusted": "43872.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 13:00:00+00:00",
+   "value_source": "44912",
+   "demand_mw": "44879.0",
+   "demand_adjusted": "44879.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 14:00:00+00:00",
+   "value_source": "46304",
+   "demand_mw": "46095.0",
+   "demand_adjusted": "46095.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 15:00:00+00:00",
+   "value_source": "48364",
+   "demand_mw": "47943.0",
+   "demand_adjusted": "47943.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 16:00:00+00:00",
+   "value_source": "50423",
+   "demand_mw": "49873.0",
+   "demand_adjusted": "49873.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 17:00:00+00:00",
+   "value_source": "52236",
+   "demand_mw": "51647.0",
+   "demand_adjusted": "51647.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 18:00:00+00:00",
+   "value_source": "53287",
+   "demand_mw": "52704.0",
+   "demand_adjusted": "52704.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 19:00:00+00:00",
+   "value_source": "54153",
+   "demand_mw": "53458.0",
+   "demand_adjusted": "53458.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 20:00:00+00:00",
+   "value_source": "54569",
+   "demand_mw": "53650.0",
+   "demand_adjusted": "53650.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 21:00:00+00:00",
+   "value_source": "55012",
+   "demand_mw": "53805.0",
+   "demand_adjusted": "53805.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 22:00:00+00:00",
+   "value_source": "54881",
+   "demand_mw": "54159.0",
+   "demand_adjusted": "54159.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-02 23:00:00+00:00",
+   "value_source": "54316",
+   "demand_mw": "54028.0",
+   "demand_adjusted": "54028.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 00:00:00+00:00",
+   "value_source": "53862",
+   "demand_mw": "53767.0",
+   "demand_adjusted": "53767.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 01:00:00+00:00",
+   "value_source": "54021",
+   "demand_mw": "53935.0",
+   "demand_adjusted": "53935.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 02:00:00+00:00",
+   "value_source": "53399",
+   "demand_mw": "53271.0",
+   "demand_adjusted": "53271.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 03:00:00+00:00",
+   "value_source": "52642",
+   "demand_mw": "52415.0",
+   "demand_adjusted": "52415.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 04:00:00+00:00",
+   "value_source": "51081",
+   "demand_mw": "50909.0",
+   "demand_adjusted": "50909.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 05:00:00+00:00",
+   "value_source": "49481",
+   "demand_mw": "49372.0",
+   "demand_adjusted": "49372.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 06:00:00+00:00",
+   "value_source": "47994",
+   "demand_mw": "47754.0",
+   "demand_adjusted": "47754.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 07:00:00+00:00",
+   "value_source": "46512",
+   "demand_mw": "46394.0",
+   "demand_adjusted": "46394.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 08:00:00+00:00",
+   "value_source": "45062",
+   "demand_mw": "44776.0",
+   "demand_adjusted": "44776.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 09:00:00+00:00",
+   "value_source": "44286",
+   "demand_mw": "44111.0",
+   "demand_adjusted": "44111.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 10:00:00+00:00",
+   "value_source": "43825",
+   "demand_mw": "43732.0",
+   "demand_adjusted": "43732.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 11:00:00+00:00",
+   "value_source": "44071",
+   "demand_mw": "43581.0",
+   "demand_adjusted": "43581.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 12:00:00+00:00",
+   "value_source": "44027",
+   "demand_mw": "43811.0",
+   "demand_adjusted": "43811.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 13:00:00+00:00",
+   "value_source": "44605",
+   "demand_mw": "44519.0",
+   "demand_adjusted": "44519.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 14:00:00+00:00",
+   "value_source": "45783",
+   "demand_mw": "45685.0",
+   "demand_adjusted": "45685.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 15:00:00+00:00",
+   "value_source": "48564",
+   "demand_mw": "47977.0",
+   "demand_adjusted": "47977.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 16:00:00+00:00",
+   "value_source": "51511",
+   "demand_mw": "50703.0",
+   "demand_adjusted": "50703.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 17:00:00+00:00",
+   "value_source": "53862",
+   "demand_mw": "52922.0",
+   "demand_adjusted": "52922.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 18:00:00+00:00",
+   "value_source": "55697",
+   "demand_mw": "54682.0",
+   "demand_adjusted": "54682.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 19:00:00+00:00",
+   "value_source": "56559",
+   "demand_mw": "55543.0",
+   "demand_adjusted": "55543.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 20:00:00+00:00",
+   "value_source": "57084",
+   "demand_mw": "56379.0",
+   "demand_adjusted": "56379.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 21:00:00+00:00",
+   "value_source": "57634",
+   "demand_mw": "57299.0",
+   "demand_adjusted": "57299.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 22:00:00+00:00",
+   "value_source": "58245",
+   "demand_mw": "57720.0",
+   "demand_adjusted": "57720.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-03 23:00:00+00:00",
+   "value_source": "57901",
+   "demand_mw": "57641.0",
+   "demand_adjusted": "57641.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 00:00:00+00:00",
+   "value_source": "57373",
+   "demand_mw": "57251.0",
+   "demand_adjusted": "57251.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 01:00:00+00:00",
+   "value_source": "57319",
+   "demand_mw": "57176.0",
+   "demand_adjusted": "57176.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 02:00:00+00:00",
+   "value_source": "56309",
+   "demand_mw": "56078.0",
+   "demand_adjusted": "56078.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 03:00:00+00:00",
+   "value_source": "56209",
+   "demand_mw": "55860.0",
+   "demand_adjusted": "55860.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 04:00:00+00:00",
+   "value_source": "54762",
+   "demand_mw": "54314.0",
+   "demand_adjusted": "54314.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 05:00:00+00:00",
+   "value_source": "52278",
+   "demand_mw": "52102.0",
+   "demand_adjusted": "52102.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 06:00:00+00:00",
+   "value_source": "50243",
+   "demand_mw": "49788.0",
+   "demand_adjusted": "49788.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 07:00:00+00:00",
+   "value_source": "48488",
+   "demand_mw": "48020.0",
+   "demand_adjusted": "48020.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 08:00:00+00:00",
+   "value_source": "47745",
+   "demand_mw": "46982.0",
+   "demand_adjusted": "46982.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 09:00:00+00:00",
+   "value_source": "47572",
+   "demand_mw": "46332.0",
+   "demand_adjusted": "46332.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 10:00:00+00:00",
+   "value_source": "47157",
+   "demand_mw": "46197.0",
+   "demand_adjusted": "46197.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 11:00:00+00:00",
+   "value_source": "47760",
+   "demand_mw": "46780.0",
+   "demand_adjusted": "46780.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 12:00:00+00:00",
+   "value_source": "48427",
+   "demand_mw": "48300.0",
+   "demand_adjusted": "48300.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 13:00:00+00:00",
+   "value_source": "50725",
+   "demand_mw": "50686.0",
+   "demand_adjusted": "50686.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 14:00:00+00:00",
+   "value_source": "51861",
+   "demand_mw": "51830.0",
+   "demand_adjusted": "51830.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 15:00:00+00:00",
+   "value_source": "53678",
+   "demand_mw": "53265.0",
+   "demand_adjusted": "53265.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 16:00:00+00:00",
+   "value_source": "55659",
+   "demand_mw": "55245.0",
+   "demand_adjusted": "55245.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 17:00:00+00:00",
+   "value_source": "57856",
+   "demand_mw": "57210.0",
+   "demand_adjusted": "57210.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 18:00:00+00:00",
+   "value_source": "59088",
+   "demand_mw": "58370.0",
+   "demand_adjusted": "58370.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 19:00:00+00:00",
+   "value_source": "59842",
+   "demand_mw": "59413.0",
+   "demand_adjusted": "59413.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 20:00:00+00:00",
+   "value_source": "60585",
+   "demand_mw": "60150.0",
+   "demand_adjusted": "60150.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 21:00:00+00:00",
+   "value_source": "60893",
+   "demand_mw": "60042.0",
+   "demand_adjusted": "60042.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 22:00:00+00:00",
+   "value_source": "60936",
+   "demand_mw": "59495.0",
+   "demand_adjusted": "59495.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-04 23:00:00+00:00",
+   "value_source": "59472",
+   "demand_mw": "58914.0",
+   "demand_adjusted": "58914.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 00:00:00+00:00",
+   "value_source": "58836",
+   "demand_mw": "58581.0",
+   "demand_adjusted": "58581.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 01:00:00+00:00",
+   "value_source": "57867",
+   "demand_mw": "57716.0",
+   "demand_adjusted": "57716.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 02:00:00+00:00",
+   "value_source": "56625",
+   "demand_mw": "56381.0",
+   "demand_adjusted": "56381.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 03:00:00+00:00",
+   "value_source": "55863",
+   "demand_mw": "55535.0",
+   "demand_adjusted": "55535.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 04:00:00+00:00",
+   "value_source": "53866",
+   "demand_mw": "53369.0",
+   "demand_adjusted": "53369.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 05:00:00+00:00",
+   "value_source": "50916",
+   "demand_mw": "50458.0",
+   "demand_adjusted": "50458.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 06:00:00+00:00",
+   "value_source": "48100",
+   "demand_mw": "47708.0",
+   "demand_adjusted": "47708.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 07:00:00+00:00",
+   "value_source": "46163",
+   "demand_mw": "45693.0",
+   "demand_adjusted": "45693.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 08:00:00+00:00",
+   "value_source": "44808",
+   "demand_mw": "44254.0",
+   "demand_adjusted": "44254.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 09:00:00+00:00",
+   "value_source": "44005",
+   "demand_mw": "43256.0",
+   "demand_adjusted": "43256.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 10:00:00+00:00",
+   "value_source": "43874",
+   "demand_mw": "42582.0",
+   "demand_adjusted": "42582.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 11:00:00+00:00",
+   "value_source": "43515",
+   "demand_mw": "42828.0",
+   "demand_adjusted": "42828.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 12:00:00+00:00",
+   "value_source": "44454",
+   "demand_mw": "43977.0",
+   "demand_adjusted": "43977.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 13:00:00+00:00",
+   "value_source": "46276",
+   "demand_mw": "45974.0",
+   "demand_adjusted": "45974.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 14:00:00+00:00",
+   "value_source": "46973",
+   "demand_mw": "46587.0",
+   "demand_adjusted": "46587.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 15:00:00+00:00",
+   "value_source": "47881",
+   "demand_mw": "46755.0",
+   "demand_adjusted": "46755.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 16:00:00+00:00",
+   "value_source": "48707",
+   "demand_mw": "47072.0",
+   "demand_adjusted": "47072.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 17:00:00+00:00",
+   "value_source": "48263",
+   "demand_mw": "47334.0",
+   "demand_adjusted": "47334.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 18:00:00+00:00",
+   "value_source": "48163",
+   "demand_mw": "47726.0",
+   "demand_adjusted": "47726.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 19:00:00+00:00",
+   "value_source": "48623",
+   "demand_mw": "48289.0",
+   "demand_adjusted": "48289.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 20:00:00+00:00",
+   "value_source": "49714",
+   "demand_mw": "49405.0",
+   "demand_adjusted": "49405.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 21:00:00+00:00",
+   "value_source": "50736",
+   "demand_mw": "50516.0",
+   "demand_adjusted": "50516.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 22:00:00+00:00",
+   "value_source": "51222",
+   "demand_mw": "50990.0",
+   "demand_adjusted": "50990.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-05 23:00:00+00:00",
+   "value_source": "51000",
+   "demand_mw": "50879.0",
+   "demand_adjusted": "50879.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-06 00:00:00+00:00",
+   "value_source": "49964",
+   "demand_mw": "49871.0",
+   "demand_adjusted": "49871.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-06 01:00:00+00:00",
+   "value_source": "50090",
+   "demand_mw": "50078.0",
+   "demand_adjusted": "50078.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-06 02:00:00+00:00",
+   "value_source": "49752",
+   "demand_mw": "49614.0",
+   "demand_adjusted": "49614.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-06 03:00:00+00:00",
+   "value_source": "48627",
+   "demand_mw": "48268.0",
+   "demand_adjusted": "48268.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-06 04:00:00+00:00",
+   "value_source": "47163",
+   "demand_mw": "46692.0",
+   "demand_adjusted": "46692.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-06 05:00:00+00:00",
+   "value_source": "45133",
+   "demand_mw": "44528.0",
+   "demand_adjusted": "44528.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2024-11-06 06:00:00+00:00",
+   "value_source": "43426",
+   "demand_mw": "42312.0",
+   "demand_adjusted": "42312.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2024_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-04 07:00:00+00:00",
+   "value_source": "47848",
+   "demand_mw": NaN,
+   "demand_adjusted": "47228.0",
+   "demand_imputed": "47228.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-04 08:00:00+00:00",
+   "value_source": "47558",
+   "demand_mw": NaN,
+   "demand_adjusted": "46402.0",
+   "demand_imputed": "46402.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-04 09:00:00+00:00",
+   "value_source": "48356",
+   "demand_mw": NaN,
+   "demand_adjusted": "45977.0",
+   "demand_imputed": "45977.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-04 10:00:00+00:00",
+   "value_source": "47315",
+   "demand_mw": NaN,
+   "demand_adjusted": "45722.0",
+   "demand_imputed": "45722.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-04 11:00:00+00:00",
+   "value_source": "47336",
+   "demand_mw": NaN,
+   "demand_adjusted": "46192.0",
+   "demand_imputed": "46192.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-04 12:00:00+00:00",
+   "value_source": "49051",
+   "demand_mw": NaN,
+   "demand_adjusted": "47672.0",
+   "demand_imputed": "47672.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-04 13:00:00+00:00",
+   "value_source": "52327",
+   "demand_mw": NaN,
+   "demand_adjusted": "51084.0",
+   "demand_imputed": "51084.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-04 14:00:00+00:00",
+   "value_source": "53725",
+   "demand_mw": NaN,
+   "demand_adjusted": "52779.0",
+   "demand_imputed": "52779.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-04 15:00:00+00:00",
+   "value_source": "54122",
+   "demand_mw": NaN,
+   "demand_adjusted": "54248.0",
+   "demand_imputed": "54248.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-04 16:00:00+00:00",
+   "value_source": "55464",
+   "demand_mw": NaN,
+   "demand_adjusted": "55706.0",
+   "demand_imputed": "55706.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-04 17:00:00+00:00",
+   "value_source": "56517",
+   "demand_mw": NaN,
+   "demand_adjusted": "56090.0",
+   "demand_imputed": "56090.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-04 18:00:00+00:00",
+   "value_source": "57885",
+   "demand_mw": NaN,
+   "demand_adjusted": "56036.0",
+   "demand_imputed": "56036.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-04 19:00:00+00:00",
+   "value_source": "57602",
+   "demand_mw": NaN,
+   "demand_adjusted": "55808.0",
+   "demand_imputed": "55808.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-04 20:00:00+00:00",
+   "value_source": "57040",
+   "demand_mw": NaN,
+   "demand_adjusted": "55766.0",
+   "demand_imputed": "55766.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-04 21:00:00+00:00",
+   "value_source": "56417",
+   "demand_mw": NaN,
+   "demand_adjusted": "55180.0",
+   "demand_imputed": "55180.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-04 22:00:00+00:00",
+   "value_source": "56094",
+   "demand_mw": NaN,
+   "demand_adjusted": "54838.0",
+   "demand_imputed": "54838.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-04 23:00:00+00:00",
+   "value_source": "56935",
+   "demand_mw": NaN,
+   "demand_adjusted": "55047.0",
+   "demand_imputed": "55047.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 00:00:00+00:00",
+   "value_source": "58347",
+   "demand_mw": NaN,
+   "demand_adjusted": "56606.0",
+   "demand_imputed": "56606.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 01:00:00+00:00",
+   "value_source": "58221",
+   "demand_mw": NaN,
+   "demand_adjusted": "57821.0",
+   "demand_imputed": "57821.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 02:00:00+00:00",
+   "value_source": "58181",
+   "demand_mw": NaN,
+   "demand_adjusted": "57603.0",
+   "demand_imputed": "57603.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 03:00:00+00:00",
+   "value_source": "57709",
+   "demand_mw": NaN,
+   "demand_adjusted": "57231.0",
+   "demand_imputed": "57231.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 04:00:00+00:00",
+   "value_source": "56971",
+   "demand_mw": NaN,
+   "demand_adjusted": "56282.0",
+   "demand_imputed": "56282.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 05:00:00+00:00",
+   "value_source": "55608",
+   "demand_mw": NaN,
+   "demand_adjusted": "54362.0",
+   "demand_imputed": "54362.0",
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 07:00:00+00:00",
+   "value_source": "50597",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 08:00:00+00:00",
+   "value_source": "49776",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 09:00:00+00:00",
+   "value_source": "49451",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 10:00:00+00:00",
+   "value_source": "49503",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 11:00:00+00:00",
+   "value_source": "50762",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 12:00:00+00:00",
+   "value_source": "53139",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 13:00:00+00:00",
+   "value_source": "56705",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 14:00:00+00:00",
+   "value_source": "58433",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 15:00:00+00:00",
+   "value_source": "58096",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 16:00:00+00:00",
+   "value_source": "57310",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 17:00:00+00:00",
+   "value_source": "56144",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 18:00:00+00:00",
+   "value_source": "54710",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 19:00:00+00:00",
+   "value_source": "53583",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 20:00:00+00:00",
+   "value_source": "52598",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 21:00:00+00:00",
+   "value_source": "51936",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 22:00:00+00:00",
+   "value_source": "51832",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-05 23:00:00+00:00",
+   "value_source": "52504",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-06 00:00:00+00:00",
+   "value_source": "54365",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-06 01:00:00+00:00",
+   "value_source": "55103",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-06 02:00:00+00:00",
+   "value_source": "54709",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-06 03:00:00+00:00",
+   "value_source": "54419",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-06 04:00:00+00:00",
+   "value_source": "53647",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-06 05:00:00+00:00",
+   "value_source": "52173",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2025-12-06 06:00:00+00:00",
+   "value_source": "50447",
+   "demand_mw": NaN,
+   "demand_adjusted": NaN,
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2025_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2026-08-05 06:00:00+00:00",
+   "value_source": "66764",
+   "demand_mw": "66761.0",
+   "demand_adjusted": "66761.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2026_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2026-08-05 13:00:00+00:00",
+   "value_source": "61133",
+   "demand_mw": "61134.0",
+   "demand_adjusted": "61134.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2026_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2026-08-05 14:00:00+00:00",
+   "value_source": "63625",
+   "demand_mw": "63626.0",
+   "demand_adjusted": "63626.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2026_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2026-08-05 15:00:00+00:00",
+   "value_source": "67271",
+   "demand_mw": "67272.0",
+   "demand_adjusted": "67272.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2026_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2026-08-06 01:00:00+00:00",
+   "value_source": "84646",
+   "demand_mw": "84647.0",
+   "demand_adjusted": "84647.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2026_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2026-08-06 03:00:00+00:00",
+   "value_source": "78780",
+   "demand_mw": "78777.0",
+   "demand_adjusted": "78777.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2026_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2026-08-06 04:00:00+00:00",
+   "value_source": "74489",
+   "demand_mw": "74492.0",
+   "demand_adjusted": "74492.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2026_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2026-08-08 15:00:00+00:00",
+   "value_source": "64934",
+   "demand_mw": "64935.0",
+   "demand_adjusted": "64935.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2026_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2026-09-03 08:00:00+00:00",
+   "value_source": "62074",
+   "demand_mw": "62075.0",
+   "demand_adjusted": "62075.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2026_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2026-09-03 14:00:00+00:00",
+   "value_source": "63981",
+   "demand_mw": "63982.0",
+   "demand_adjusted": "63982.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2026_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2026-09-03 17:00:00+00:00",
+   "value_source": "73268",
+   "demand_mw": "73269.0",
+   "demand_adjusted": "73269.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2026_Jul_Dec.csv"
+  },
+  {
+   "hour_end_utc": "2026-09-04 02:00:00+00:00",
+   "value_source": "76751",
+   "demand_mw": "76750.0",
+   "demand_adjusted": "76750.0",
+   "demand_imputed": NaN,
+   "bulk_file": "EIA930_BALANCE_2026_Jul_Dec.csv"
+  }
+ ],
+ "dst_offset_check": {
+  "rows": 42361,
+  "offset_mismatches": 0,
+  "observed_offsets": [
+   -6.0,
+   -5.0
+  ],
+  "mismatch_examples": []
+ },
+ "anomaly_screen_descriptive": {
+  "rule": "value/trailing-168h-median < 0.6 or > 1.6 (descriptive, not excluded)",
+  "count": 3,
+  "rows": [
+   {
+    "hour_end_utc": "2022-02-04 01:00:00+00:00",
+    "value_source": "67857",
+    "status": "valid",
+    "trailing_168h_median": "42240.0"
+   },
+   {
+    "hour_end_utc": "2022-02-04 02:00:00+00:00",
+    "value_source": "67846",
+    "status": "valid",
+    "trailing_168h_median": "42240.0"
+   },
+   {
+    "hour_end_utc": "2022-02-04 16:00:00+00:00",
+    "value_source": "68862",
+    "status": "valid",
+    "trailing_168h_median": "42926.5"
+   }
+  ]
+ },
+ "region_gate": {
+  "pretest_valid_hourly_fraction": 1.0,
+  "pretest_valid_hourly_fraction_ok": true,
+  "unresolved_conflicting_keys": 0,
+  "conflicts_ok": true,
+  "unexplained_authority_break": false,
+  "authority_ok": true,
+  "eligible_origin_fraction_by_pretest_year": {
+   "2022": 1.0,
+   "2023": 1.0,
+   "2024": 1.0,
+   "2025": 1.0
+  },
+  "eligible_origins_ok": true,
+  "passed": true
+ },
+ "registry": {
+  "origins": 1734,
+  "eligible": 1734,
+  "by_split": {
+   "calibration": {
+    "size": 365,
+    "sum": 365
+   },
+   "test": {
+    "size": 273,
+    "sum": 273
+   },
+   "train": {
+    "size": 730,
+    "sum": 730
+   },
+   "validation": {
+    "size": 366,
+    "sum": 366
+   }
+  },
+  "exclusions": []
+ },
+ "artifacts": {
+  "source_demand_ERCO_snap_20261011.parquet": "0e3cb3c354ddc1c4dc8fc77f90ad2dd3e40aafa5b28e056f90bfaa7f55b8f201",
+  "origins_ERCO_snap_20261011.parquet": "6f8ef3bf4cf65ad711842c349e3a6b05200e3cfcebebaab10b77d8c19a5dcedd"
+ }
+}

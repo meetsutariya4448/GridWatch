@@ -1,0 +1,340 @@
+{
+ "protocol_sha256": "5617534f0e1113a61c4577a84cb761cc7c9268856d6164694939a07f4fd76b4a",
+ "snapshot_id": "snap_20261011",
+ "selected_region": "ERCO",
+ "local_timezone": "America/Chicago",
+ "selection_rule": "first candidate in fixed preference ISNE, NYIS, ERCO, PJM passing the pretest gate; no forecast computed",
+ "candidate_decisions": [
+  {
+   "candidate": "ISNE",
+   "audited": true,
+   "passed": false,
+   "eligible_origin_fraction_by_pretest_year": {
+    "2022": 1.0,
+    "2023": 1.0,
+    "2024": 0.9398907103825137,
+    "2025": 1.0
+   },
+   "pretest_valid_hourly_fraction": 0.9999144421629022,
+   "invalid_hours": {
+    "null": 3
+   }
+  },
+  {
+   "candidate": "NYIS",
+   "audited": true,
+   "passed": false,
+   "eligible_origin_fraction_by_pretest_year": {
+    "2022": 1.0,
+    "2023": 1.0,
+    "2024": 0.8797814207650273,
+    "2025": 0.9397260273972603
+   },
+   "pretest_valid_hourly_fraction": 0.9998574036048369,
+   "invalid_hours": {
+    "nonpositive": 11
+   }
+  },
+  {
+   "candidate": "ERCO",
+   "audited": true,
+   "passed": true,
+   "eligible_origin_fraction_by_pretest_year": {
+    "2022": 1.0,
+    "2023": 1.0,
+    "2024": 1.0,
+    "2025": 1.0
+   },
+   "pretest_valid_hourly_fraction": 1.0,
+   "invalid_hours": {}
+  }
+ ],
+ "api_acquisition": {
+  "snapshot_id": "snap_20261011",
+  "respondent": "ERCO",
+  "partitions": 59,
+  "returned_rows": 42361,
+  "expected_slots": 42361,
+  "all_contract_ok": true,
+  "overlap_recheck": [
+   {
+    "label": "2021-12",
+    "recheck_at_utc": "2026-10-11T18:52:21.400617+00:00",
+    "original_rows_sha256": "cb8f22d1f34c3b634528f0666e11d1a3f0ece08fe97c324137b9181488620495",
+    "recheck_rows_sha256": "cb8f22d1f34c3b634528f0666e11d1a3f0ece08fe97c324137b9181488620495",
+    "identical": true
+   },
+   {
+    "label": "2026-09",
+    "recheck_at_utc": "2026-10-11T18:52:22.402934+00:00",
+    "original_rows_sha256": "73df46b4d5671b19bfa21d648fccb0ca223e2e0f504fcdbd643c7f03ef6c765a",
+    "recheck_rows_sha256": "73df46b4d5671b19bfa21d648fccb0ca223e2e0f504fcdbd643c7f03ef6c765a",
+    "identical": true
+   }
+  ],
+  "raw_bytes": 8042394,
+  "requests": 61
+ },
+ "api_raw_files": {
+  "part_2021-12.manifest.json": "78d44a83a0d34834d64f32b26ea4668ce5ea8866cffa291be396a11fa12dcfaa",
+  "part_2021-12_off0.json": "9fee193a01554267c7818851cd85c3f3ad3469476862390c217c30d10f3ab73b",
+  "part_2022-01.manifest.json": "bda4baae3c2e15f2b1595921ab1a2dd50adc8a79d0b7fca34060a303bcf3c8ab",
+  "part_2022-01_off0.json": "b0b50f005863033232fca1721860fedabe5e1eb7c60bd353d38c58eb094b0fc2",
+  "part_2022-02.manifest.json": "c532afa4a3f3f817844f4fc4031cd4524a9a441149a7b3b568affb590f06bc95",
+  "part_2022-02_off0.json": "a3282df040efb10b98fd4f0c155f4babfa543cd3fa35fcf5fcccb435b35a6e63",
+  "part_2022-03.manifest.json": "9e5b2872f8a04d3ca142910a57267ddabb45eb64a3d22c2e190ec68e3abd431c",
+  "part_2022-03_off0.json": "27c853e98a64248f11b9712454e12efbd268ff37d43a500648f48c31ee0151ef",
+  "part_2022-04.manifest.json": "bf73959005578278da498f936e34b8c8ece03ddc5203682105f37e25b2cb6f81",
+  "part_2022-04_off0.json": "998b3b2b89db23dba189805b8fc10c0683cf4d6002b3d318f0dcbff12808ef22",
+  "part_2022-05.manifest.json": "ec47b57dcf7e1b1be09b890d5c66949f60a41ee705276b7306dcc199a7314733",
+  "part_2022-05_off0.json": "48266db10381f0934de39cf4f52082d895c5850ff5172e9056098c912f635882",
+  "part_2022-06.manifest.json": "eca07ee347a6cd0d12efa9dc63e728d100e6d75a317a994f0b63740598a319a8",
+  "part_2022-06_off0.json": "61bf9af8fa6e261c9d2e300cc80aea52fe4fd13ff364557241226a02d39db09a",
+  "part_2022-07.manifest.json": "7de48dc67346dd646c313bdb86da20d66ca9c643ac69fd5a288e30317064f07c",
+  "part_2022-07_off0.json": "03308254435e50ed32cff579ec24a10d86fb04b0caf181657cddd01257016d2a",
+  "part_2022-08.manifest.json": "36e3fdb10f0aa4dcb5d3585b1dc99ad759fb4955273443adffce9435c4eb65ad",
+  "part_2022-08_off0.json": "d6741b2eb1e0183db285646df9673c814d6ae629f554a40a7de00851b4a3fb16",
+  "part_2022-09.manifest.json": "625045ddf36c9f62e6db11ef844019787624121c50dee21314c135e008e798da",
+  "part_2022-09_off0.json": "f7c88be0aa1a8cbe413ddea94d95f90d2fc3c4226592d106117dd92fd09c15c1",
+  "part_2022-10.manifest.json": "cf958751e4c041e2e24ce3264f19d68101a19b7a192b91da984332877ba1f68d",
+  "part_2022-10_off0.json": "c0443b48172652369cc42c79824afec11821f5b50114bd8c14d93e667463a624",
+  "part_2022-11.manifest.json": "cf27d743ea11b3f59ddee186a4b7da885c4ff0f3b648a7cbf3899835700b38d0",
+  "part_2022-11_off0.json": "f0ca7f0d65d3b8e038d89f83df7dceb8b019a8f0dab77f39cc6e531721a01a48",
+  "part_2022-12.manifest.json": "2975f6b12407a48a8430d23d73882a322f90147c1a92129ea937f188eb9f24a6",
+  "part_2022-12_off0.json": "d2af4f60a352e804bee2fdcd8058f03fabac3b92b4bc2e8e770c6eef76f376fe",
+  "part_2023-01.manifest.json": "9bae03d4771f767418bd1f6d999b7938dcd12d6417cab75289c31262faa36fed",
+  "part_2023-01_off0.json": "b5c87e478c139c2dfffbc88b79befd917ab972f8c9e7a98ced74bcbb4888c9ba",
+  "part_2023-02.manifest.json": "1e38ae04519b70b432da0d26a00aabe4808117fa0407ba9b977654a42c965d81",
+  "part_2023-02_off0.json": "638354b891314b254e2393eb422c689815116079b11f746255b130ff2edf359b",
+  "part_2023-03.manifest.json": "a07af38d970c051b2b7059c2beea2a28a335efa6075588d3490e592a051bb1b6",
+  "part_2023-03_off0.json": "600a5d325aaacbcfc0d6d06f0780cc47f99fa5e2bc167b8c414faecd2acfe14b",
+  "part_2023-04.manifest.json": "dd7e9fc80fcc00ea44af31ef761d926962780e989646ce2fff93d5ace46da4e0",
+  "part_2023-04_off0.json": "85651bd97dde56b6de8aae37bde382a63f6dc6445c9ef94f415567e71bc26800",
+  "part_2023-05.manifest.json": "9d82fdf9bac10780113872f7444435040e7b7253bf72b5e9f5afe051bf0a1680",
+  "part_2023-05_off0.json": "2fee42b88ace529ad5e893a314da960deac8ca88b9325d3898e501d6afee3cd3",
+  "part_2023-06.manifest.json": "0ae6663c976eb896a8853d1f2c86837f6d459b1fbfe6b15b4abe128d6dd1fdb3",
+  "part_2023-06_off0.json": "945a34b07783c763cd1e1a6c494f2b51719980d8745f38fc0a4de75622f4061c",
+  "part_2023-07.manifest.json": "fbab3b819b750f025f0d3884f31063ceebdc609c222c70b74c19fb5524a175bf",
+  "part_2023-07_off0.json": "25e4efa3dca5e47b0180a30495b1d0d4505f782b73b4d4de668c29f3acadf9b7",
+  "part_2023-08.manifest.json": "d03e3c73b5c667ad6a9a0993c85026a3863166b9fb2670d11bb91ec6f643df4f",
+  "part_2023-08_off0.json": "e49530d8dac801faceb8ca21e1bafb144516e38f60b2720aaf40ac9b3f064676",
+  "part_2023-09.manifest.json": "bbcb05444f9d0b94ab8edea2f047b24131d2413f17c18edff277ecff7872fa65",
+  "part_2023-09_off0.json": "3f20ebcbec8f3a6248df4dc2962feefad053df5b951562bc3c47b6ad663c829e",
+  "part_2023-10.manifest.json": "8a06d8390c0bf85e159ef13abc6e983525908cc0c8daa0378e6621fd672dbb80",
+  "part_2023-10_off0.json": "419e911c857c10590e579af7c3e7652fd84649b52590b45e7d8594606e773e99",
+  "part_2023-11.manifest.json": "42cc4d2886ad6687bd1567216c91cdfccd454854d745c171bee02782c96a3824",
+  "part_2023-11_off0.json": "bf14afff543c1b6515223bef3b554a0a1b52df09952c7b7f1c77996fee28d512",
+  "part_2023-12.manifest.json": "d11f140fee16a2e5d5562a337b812ea065702a8fd0c3f7ad0fe8da345b1e8334",
+  "part_2023-12_off0.json": "66b1a365d21002d048b86bd686ed0377ae3eb454b3d454b03d0304fe22c07203",
+  "part_2024-01.manifest.json": "7090a5581e60d26bc3064c479991e3c828f2a15c87395326c157cc9d0234cd7a",
+  "part_2024-01_off0.json": "286323f01e8a977bf272b02e88c2bc5c9e241d088a8bc1c431576150aecdfa03",
+  "part_2024-02.manifest.json": "b2e971f91bb89dc8649491dbe3e18707a59b4d9ef9c217d81da48c58672e8d48",
+  "part_2024-02_off0.json": "da0f5f5fea0528704d4d2c5305d6f5cd7a09c099fbce8374eaadc9b68b72c8e7",
+  "part_2024-03.manifest.json": "e1a05514a60a1142c7fa33bd7ab10aa1b756987c66fc65e03153888445f6c45e",
+  "part_2024-03_off0.json": "5329bcbddee7bcde53ba590dc3643aab0d922671ddd99b147913be0d64fa7ad0",
+  "part_2024-04.manifest.json": "9abff9e7bb81474c03c7aa6c63976f44df7e08591f823604f491723c57741dc4",
+  "part_2024-04_off0.json": "272dcda6e081ef244460673d1276b1175aa6ec899959cb887b4cf61ba0e7b214",
+  "part_2024-05.manifest.json": "02eb12c519bb146d826a8892216bc46edca50246c461bbc925500e42f3a6c5ba",
+  "part_2024-05_off0.json": "f272fb463644ac05cc1d706f4def9f2662b5a132c745d2cb444d27f9433b6122",
+  "part_2024-06.manifest.json": "fa9c6307c6874e8b690c51569f1c39f5098c6cd33377dd5992b82ae93bce6666",
+  "part_2024-06_off0.json": "b84be222cb517f6c95e0b1f5765369011cf126bc3f20daa9cad0919a571d64df",
+  "part_2024-07.manifest.json": "124a9ae649664473a8ac2309a54d81e847c1b5be4715a188d909dcfcaf47526f",
+  "part_2024-07_off0.json": "693c3cc6e63bb4b5f76b8fe2bf2a4651be7c89b87678565a76b3309697e7e5c2",
+  "part_2024-08.manifest.json": "0e1362263c2ff0259dd93d203f8997c5eda5d3d4390a25296a14879288e62136",
+  "part_2024-08_off0.json": "e8f3e23c5df32d56cc8626fa8f56000e47fc874ceb3839182b512ecf8e86d12d",
+  "part_2024-09.manifest.json": "ef44baee9ab6a4afbeb755abb3e7f530047e2f97224435cbc83493fa88c71d70",
+  "part_2024-09_off0.json": "2e572ec08cf2a4e49b3f484f622b394503604bac7daa72870ad899d7f5870997",
+  "part_2024-10.manifest.json": "a89392d8e0813d27db29ad6ac4ffc797f518af96d389a7157c438109e8849bcf",
+  "part_2024-10_off0.json": "273f0367f3e0e23d734251ec1a65838c093e37ec99264b0db4b25ba941a20d15",
+  "part_2024-11.manifest.json": "846295251f37ff0eea88e013ae1f4ff37b37a80f6d7bec247d2fc3002c32925f",
+  "part_2024-11_off0.json": "a98e25dad3bf64b20bc8891c6e1aa9c1f84642abadfa0bda9f12dcffeeba8e5c",
+  "part_2024-12.manifest.json": "dd4d1f4c7e8fae45d9e97d8b0ab41725801f74e055ad02c77c146071598730ca",
+  "part_2024-12_off0.json": "b63f84f725af40b1478cd22fb8791a8ed4ffb1ef4ef72e48367bac4933e541d8",
+  "part_2025-01.manifest.json": "805dd2745ab01037aa20cdf09400ab9de29cc9f63f4a3b1ae8ab8d893410dde6",
+  "part_2025-01_off0.json": "12ad8f94befa213b87d6dc888e711b102abd18e0523b81cced963727f799e5db",
+  "part_2025-02.manifest.json": "2130b44119a2a0a53e977e19cad219080e2e3290f5104e77223c1e8479ea374d",
+  "part_2025-02_off0.json": "abb76b678ab4489d7ca5bd1a2331f16f4ee8ae042193465b92515eb4c4498967",
+  "part_2025-03.manifest.json": "ab2f7889c19ecac6fb0509b9cf68d948417a4b6bd2af092d177ec344d3a46c0c",
+  "part_2025-03_off0.json": "5ba92f78df88a0978923faed0928562a189bd063a183c0b36be532d5d165aaf1",
+  "part_2025-04.manifest.json": "b3efc9794ba4fda8928d9e9fde1d324f38060fe4b08cedefc650f1a51148f9df",
+  "part_2025-04_off0.json": "56b88331908200a3c6bd85367414b0d965cb5e867fc7ba378a2f11f19247ebb8",
+  "part_2025-05.manifest.json": "65512adda542d6bed7bd9b06af4ef69ab29c19418077832f60c10bf9bcc3e5cc",
+  "part_2025-05_off0.json": "fd0bd9cf26ceb3a85c53c27855ee96e6695e6b24724cce26d234f06aef299cbf",
+  "part_2025-06.manifest.json": "f046c0ee0766a11eb24bc58bffb5abe0d2ca0329ad4a75028c4fd9b357d93389",
+  "part_2025-06_off0.json": "14daff4279b7506a4c7f5e58646a9149976f3af3f765835b05aceb9cfa4afe6a",
+  "part_2025-07.manifest.json": "9da91a45548858c080d698835683d49ad093e9aa81eb508dc50bca693415d107",
+  "part_2025-07_off0.json": "6c36d63cab2fa7d60f6b7e2a0e5022889964db6088629d885d3fe5b044171c40",
+  "part_2025-08.manifest.json": "c5beb9bc9eb67ef0378e284eda48ebb9a5eaf24b1b4ff75a142efec869b0664e",
+  "part_2025-08_off0.json": "0bc08ed3d96e4ba1cfdb629d5d72c92674c6aef1eea5a264a67cb90b9d04d86c",
+  "part_2025-09.manifest.json": "a53e7f389848efddc1ceeadef9807b35633f22ba48ede7a917d14cd77d006a27",
+  "part_2025-09_off0.json": "4604af447ccd9c92587dc1702c38782364e4e91fd4f5d9c81781eebfe8f71bad",
+  "part_2025-10.manifest.json": "dd2588caac55393a497b24bff8ab4cdbde83cca99aa1a9085e65331656b4d885",
+  "part_2025-10_off0.json": "4916dcadb198c495a15f53da42d653f17f2c0dc34c18ff52b99750d6ee6a4e5e",
+  "part_2025-11.manifest.json": "5a90737e836e86aca8addb70439c909178fcb42fa7e02499b3b000518d3cb1d8",
+  "part_2025-11_off0.json": "4fe6389653bf7bf25fc1dd8d3f6dc0824410d13133514bfb03a5cbc5aa7921e8",
+  "part_2025-12.manifest.json": "409513101dd9c276c9683b62e752f4f55832e26a52c6c8476e4617bf5c89ebd8",
+  "part_2025-12_off0.json": "f016aa679147233797af91bbcf23e0bf6816a36cba4e1b001877c28ba377ffb2",
+  "part_2026-01.manifest.json": "100eeab6f535581a05bfdcb4d982149d922e4c0b625d74d0ad158acdf1106eec",
+  "part_2026-01_off0.json": "36f947eca836c8a3cf3dad3892bdce451e1b7fcdf67808b8ad8bc82b3f8e8428",
+  "part_2026-02.manifest.json": "f47ec243fa945ab5fc7a12a6b7a1a46cae1707c8a13d9493e086f5bad92fa92d",
+  "part_2026-02_off0.json": "750ad6e1a1bf217c042e2782da7984bffeb748e3b134e52a926b1b38575e87b8",
+  "part_2026-03.manifest.json": "2dd504c5a3de390bebece372413a649b01f2ccd317f6f4c733bde0a31f880aeb",
+  "part_2026-03_off0.json": "4218a5fb0eb0493c38c9822d066e608317c13f6f652280e2644754936ceba753",
+  "part_2026-04.manifest.json": "ecf8332cec04bce29a8c5104e8354224bd9410f3343775dcb12ee1eda9b58487",
+  "part_2026-04_off0.json": "c3b6a24646c551c05417c1c2fef8e8f5880de316f605ec4f31003a6665af1a9e",
+  "part_2026-05.manifest.json": "53cc356522912b9089d7f3eacbee5b8e0fc64bc41f95369f72ff1fbdf731332f",
+  "part_2026-05_off0.json": "c90d3cf703946be66092b615f613f27b2537238abb4e33b2b5ae779eee01a820",
+  "part_2026-06.manifest.json": "8a5136dd07a8a26a2724a78e7d0d0437c10574d8297bdd0a89b706f9c938d484",
+  "part_2026-06_off0.json": "7e539e6d0eb808110f13fb9d4de9316d7e604785c3576ff6bd124bb18c3148c7",
+  "part_2026-07.manifest.json": "e625aa7865dc599808f1de9c7beb58a363bf67d772d6cb0cd7c9657390d4961e",
+  "part_2026-07_off0.json": "89b9ccf0d11803dca2cec1f28d80eaba06ec515afca4cb363c5c374eacdac04c",
+  "part_2026-08.manifest.json": "8c73f27f1712db1af121212b305394effa64fc3313ccf99e90e30fae5ebe8e33",
+  "part_2026-08_off0.json": "77deedbe40532f6c126b6ae599767f420990c7c258a6ace34451e4cc90cee1b2",
+  "part_2026-09.manifest.json": "c27390448b24fd41a33e6e4e9cd4d389d5444c7dccf1051056d6715c2252995e",
+  "part_2026-09_off0.json": "cbdb84ab14418dce9ca0cf8c3c93e49e70593e1fd71c6d324b36b1e02fbf912d",
+  "part_2026-10.manifest.json": "4e9fadc3985772c8b8521da7e1eca3e2a9af879d8a8b8a7a979a41f4ccfc208d",
+  "part_2026-10_off0.json": "57686e0fab56d515908b128f0c0769e4fa0ae7a12024474adc77fe03425ed65c"
+ },
+ "bulk_extracts": [
+  {
+   "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2021_Jul_Dec.csv",
+   "retrieved_at_utc": "2026-10-11T18:49:19.065000+00:00",
+   "last_modified": "Sun, 11 Oct 2026 14:38:02 GMT",
+   "national_sha256": "66afadcab6865f74cebd6db82e363a66976846241c040cba66baf240afcd669b",
+   "national_bytes": 43438192,
+   "extract_rows": 4417,
+   "extract_sha256": "bd83fa21582954f991ccfd523fcad76878b5fd18691ad00720bfa75ca7421104",
+   "resumed": false
+  },
+  {
+   "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2022_Jan_Jun.csv",
+   "retrieved_at_utc": "2026-10-11T18:49:28.311999+00:00",
+   "last_modified": "Sun, 11 Oct 2026 14:38:08 GMT",
+   "national_sha256": "d3d315a0c29d9527a1c64cf6ddcdcc5c0b7281fddd99199bd70f06d242e503d5",
+   "national_bytes": 42567904,
+   "extract_rows": 4343,
+   "extract_sha256": "b2cc1bbdf01fe3f2fc32ffbf825d913ca6046ab6b183978cf57b8c598a739674",
+   "resumed": false
+  },
+  {
+   "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2022_Jul_Dec.csv",
+   "retrieved_at_utc": "2026-10-11T18:49:29.154047+00:00",
+   "last_modified": "Sun, 11 Oct 2026 14:38:14 GMT",
+   "national_sha256": "267575c29ef40f386bcf3bc3993013b9ce13a3a154b89b702559a75dd742976d",
+   "national_bytes": 42909865,
+   "extract_rows": 4417,
+   "extract_sha256": "8d7bf269aa5f1cb0d30af718101cf293f0a2aadf9cfa0921dc16143ba20d6b77",
+   "resumed": false
+  },
+  {
+   "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2023_Jan_Jun.csv",
+   "retrieved_at_utc": "2026-10-11T18:49:36.039539+00:00",
+   "last_modified": "Sun, 11 Oct 2026 14:38:20 GMT",
+   "national_sha256": "a0e14e9c07ab4cc1de3e384c7be890b0c61d9de3fe04ad3ae5ec739f1f35ec1b",
+   "national_bytes": 41981693,
+   "extract_rows": 4343,
+   "extract_sha256": "4a225032df06aeff79d75645a912439fe97ef12fe58bfb1d3d8b8b3b0e6b707e",
+   "resumed": false
+  },
+  {
+   "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2023_Jul_Dec.csv",
+   "retrieved_at_utc": "2026-10-11T18:49:36.997810+00:00",
+   "last_modified": "Sun, 11 Oct 2026 14:38:26 GMT",
+   "national_sha256": "c719fc1b513eec8982ce209b6e3173fc64b2d0d243f83d3bf0d8d1adf6222de2",
+   "national_bytes": 42574041,
+   "extract_rows": 4417,
+   "extract_sha256": "fdd9fef970b85b7177dad9219da72748d3fb4aee08b23d120b914cff3ea6e913",
+   "resumed": false
+  },
+  {
+   "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2024_Jan_Jun.csv",
+   "retrieved_at_utc": "2026-10-11T18:49:37.996240+00:00",
+   "last_modified": "Sun, 11 Oct 2026 14:38:32 GMT",
+   "national_sha256": "26768c495c3ba987e29d79df2e40d4e741f9dbcff086f53c12ff774465756a10",
+   "national_bytes": 41742812,
+   "extract_rows": 4367,
+   "extract_sha256": "a9a53c76d92c456abc2e4da2c6e58c5e1d22def3f5b09b953d073e0dc965637c",
+   "resumed": false
+  },
+  {
+   "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2024_Jul_Dec.csv",
+   "retrieved_at_utc": "2026-10-11T18:49:39.044323+00:00",
+   "last_modified": "Sun, 11 Oct 2026 14:38:38 GMT",
+   "national_sha256": "a602a8e577cfdd2fa3083413eaa4dd8ba7f0d2b26a2986f8f6d22917465ea49f",
+   "national_bytes": 47928993,
+   "extract_rows": 4417,
+   "extract_sha256": "9f04b814e9d8e3a0f1350626a8fcef46767290212e6e3684551b4bd2fb1bdb56",
+   "resumed": false
+  },
+  {
+   "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2025_Jan_Jun.csv",
+   "retrieved_at_utc": "2026-10-11T18:49:40.195986+00:00",
+   "last_modified": "Sun, 11 Oct 2026 14:38:44 GMT",
+   "national_sha256": "fac4bb991dfa1dab3b4b35300ccab54ac99be13a40ce91954db8ddafb2816242",
+   "national_bytes": 47565054,
+   "extract_rows": 4343,
+   "extract_sha256": "74c63f044dba4c675940f461a24aeb19f26a32f0a99011713b8b11f849ed0ef5",
+   "resumed": false
+  },
+  {
+   "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2025_Jul_Dec.csv",
+   "retrieved_at_utc": "2026-10-11T18:49:41.234021+00:00",
+   "last_modified": "Sun, 11 Oct 2026 14:38:50 GMT",
+   "national_sha256": "1146158b972439db7c7f4cc7d0491e07644ddbf244d03b8ecb44cb2c833d10f1",
+   "national_bytes": 48256021,
+   "extract_rows": 4417,
+   "extract_sha256": "869943cf867f10fb627a448880576c9b83b215d49c295ec62be00980475c452d",
+   "resumed": false
+  },
+  {
+   "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jan_Jun.csv",
+   "retrieved_at_utc": "2026-10-11T18:49:42.274883+00:00",
+   "last_modified": "Sun, 11 Oct 2026 14:38:57 GMT",
+   "national_sha256": "1b3eaf7b0af08393f4d1593125b0c0f502f93e036d961b7dd6d50fc8e618582f",
+   "national_bytes": 47107225,
+   "extract_rows": 4343,
+   "extract_sha256": "cc8e93a80f528ac08954c19521c099a6a6629f87142a21ce32b0ecad09a7db18",
+   "resumed": false
+  },
+  {
+   "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jul_Dec.csv",
+   "retrieved_at_utc": "2026-10-11T18:49:50.448749+00:00",
+   "last_modified": "Sun, 11 Oct 2026 14:39:02 GMT",
+   "national_sha256": "46706afe98b9ccd3d658a48aff24ee849450e616c890a7538eea06c6f9f4a8ae",
+   "national_bytes": 26933706,
+   "extract_rows": 2472,
+   "extract_sha256": "28b1afc8d409aac4ebf76ff1afb80e429bdd1c4c283b64686dd468c285712cfb",
+   "resumed": false
+  }
+ ],
+ "processed": {
+  "source_demand_ERCO_snap_20261011.parquet": "0e3cb3c354ddc1c4dc8fc77f90ad2dd3e40aafa5b28e056f90bfaa7f55b8f201",
+  "origins_ERCO_snap_20261011.parquet": "6f8ef3bf4cf65ad711842c349e3a6b05200e3cfcebebaab10b77d8c19a5dcedd",
+  "origins_ERCO_snap_20261011.csv": "0efc6b949ae0f60a1c2219e84d4669d610dc3ace99721af967d40b63a7fd2479",
+  "quality_report_ERCO_snap_20261011.json": "aed4c4abd6e8002d8bdac4dbec6b9cbb2d6fe238228d11c73e4be78f9726c472"
+ },
+ "counts": {
+  "expected_slots": 42361,
+  "valid_hours": 42361,
+  "origins": 1734,
+  "eligible_origins": 1734,
+  "by_split": {
+   "calibration": {
+    "size": 365,
+    "sum": 365
+   },
+   "test": {
+    "size": 273,
+    "sum": 273
+   },
+   "train": {
+    "size": 730,
+    "sum": 730
+   },
+   "validation": {
+    "size": 366,
+    "sum": 366
+   }
+  }
+ }
+}
