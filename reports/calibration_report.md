@@ -61,7 +61,8 @@ whole-path nor peak coverage.
 
 ## Burn-in period (2025-01-01 … 03-31; descriptive only)
 
-Rolling windows are shorter than 90 paths early in January only where Dec-2024 seeds are missing; every
-burn-in origin had ≥ 30 matured paths (Dec-2024 forecasts seed the window). Burn-in summaries:
+Prequential forecasts start at origin 2024-12-01, so burn-in windows grow from 30 matured paths
+(origin 2025-01-01) to the full 90 (first reached at origin 2025-03-02); every assessment origin used
+exactly 90 matured paths. Burn-in summaries:
 `reports/tables/calibration2025_burnin_summary.csv`. Per-step assessment:
 `reports/tables/calibration2025_assessment_by_step.csv`.
