@@ -1,0 +1,205 @@
+# GridWatch frozen analysis protocol v1.
+# Written 2026-10-11 before acquiring the study series or inspecting any forecast performance.
+# Bounded feasibility samples (3,239 EIA rows) were inspected during planning, so this is a
+# frozen prospective analysis procedure for a retrospective dataset, NOT a blinded preregistration.
+# Controlling source: GridWatch blueprint 14_final_build_specification.md.
+# Any change after commit must be recorded in docs/deviations.md before rerunning.
+
+protocol_id: gridwatch-h24-delay24-protocol-v1
+experiment_name_template: "gridwatch/{region}/h24/delay24/protocol-v1"
+seed: 20261011
+threads: 4
+
+region:
+  provisional: ISNE
+  fixed_preference: [ISNE, NYIS, ERCO, PJM]   # first passing candidate is selected; never by accuracy
+  local_timezone:
+    ISNE: America/New_York
+    NYIS: America/New_York
+    ERCO: America/Chicago
+    PJM: America/New_York
+  holiday_calendar: {country: US, subdiv: null, observed: true}   # US federal holidays incl. observed days
+  quality_gates:                    # evaluated on pretest origins 2022-2025 only (outcome-blind)
+    min_valid_hourly_fraction: 0.99
+    max_unresolved_conflicting_keys: 0
+    allow_unexplained_authority_break: false
+    min_eligible_origin_fraction_per_pretest_year: 0.95
+  test_min_eligible_origin_fraction: 0.90   # below this: restricted cohort, withhold broad claims
+
+source:
+  api_route: https://api.eia.gov/v2/electricity/rto/region-data/data/
+  metric: D
+  frequency: hourly
+  first_hour_end_utc: "2021-12-01T00:00:00Z"
+  last_hour_end_utc: "2026-10-01T00:00:00Z"     # inclusive; Sep 30 origin's 24th target ends here
+  expected_slots: 42361
+  partition: month                     # by API period month; final single-hour Oct-2026 partition
+  page_length: 5000
+  min_request_interval_seconds: 1.0
+  retry_backoff_seconds: [5, 20, 60]   # capped: at most 3 retries per request, then fail loudly
+  max_retry_after_seconds: 300         # longer Retry-After = quota exhausted -> stop, do not wait
+  overlap_recheck_partitions: ["2021-12", "2026-09"]
+  value_units_expected: megawatthours
+  bulk_reconciliation:
+    url_template: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_{year}_{half}.csv
+    files:
+      - [2021, Jul_Dec]
+      - [2022, Jan_Jun]
+      - [2022, Jul_Dec]
+      - [2023, Jan_Jun]
+      - [2023, Jul_Dec]
+      - [2024, Jan_Jun]
+      - [2024, Jul_Dec]
+      - [2025, Jan_Jun]
+      - [2025, Jul_Dec]
+      - [2026, Jan_Jun]
+      - [2026, Jul_Dec]
+    note: Server ignores HTTP byte ranges, so each national file is downloaded transiently, hashed,
+      the selected respondent's rows extracted, and the national file deleted.
+
+timeline:
+  origin_hour_utc: 0
+  delay_hours: 24                 # assumed; c = o - 24h inclusive
+  context_hours: 504              # slots c-503h .. c
+  horizon_steps: 48               # model output steps after c
+  scored_steps: [25, 48]          # hour ends o+1h .. o+24h
+  secondary_scored_steps: [25, 36]  # exploratory next-12h window
+  sensitivity_delay_hours: 48     # 72-step forecast, score 49-72, common feasible models only
+
+splits:                           # by forecast-origin date (UTC, inclusive)
+  train:       ["2022-01-01", "2023-12-31"]
+  validation:  ["2024-01-01", "2024-12-31"]
+  calibration: ["2025-01-01", "2025-12-31"]
+  test:        ["2026-01-01", "2026-09-30"]
+  # Boundary maturity: at lock origin o, a complete path from origin r is admissible iff
+  # r + 24h <= o - 24h  (r <= o - 48h). Hence the 2025-01-01 champion lock uses validation
+  # origins through 2024-12-30, and the 2026-01-01 calibration lock uses 2025 origins through 2025-12-30.
+  champion_lock_origin: "2025-01-01"
+  calibration_lock_origin: "2026-01-01"
+
+eligibility:
+  # Common data mask, shared by every model, fixed before modelling:
+  require_complete_context: true      # all 504 slots valid (present, non-null, finite, > 0)
+  require_complete_scored_targets: true   # all 24 scored labels valid
+  imputation: none                    # no target or context imputation in the primary analysis
+  # Training/calibration paths additionally require the path to be mature; rows with an invalid
+  # label at any lead are dropped individually (logged), never filled.
+
+refit:
+  schedule: monthly                   # at the first origin of each month
+  training_origin_start: "2022-01-01"
+  maturity_rule: "r + 24h <= o - 24h"
+
+features:
+  level: mean of the 168 hourly values ending at anchor c (available)
+  target_transform: "target - level (models predict de-levelled demand; prediction = level + output)"
+  anchor_lags_hours: [0, 1, 2, 24, 48, 168, 336]       # values at c - lag, minus level
+  rolling_windows_hours: [24, 168, 504]                # mean/std/min/max ending at c
+  recent_changes: ["y[c]-y[c-1]", "y[c]-y[c-24]", "y[c]-y[c-168]"]
+  target_aligned_seasonal:            # source time always <= c (asserted)
+    - daily_pattern: "y[c - 24*ceil(k/24) + k]  (latest available same UTC hour; = y[target-48h] for k in 25..48)"
+    - weekly: "y[target - 168h]"
+    - biweekly: "y[target - 336h]"   # context-504 only
+  calendar_known: [lead, target_local_start_hour, target_local_weekday, target_local_month,
+                   target_doy_sin, target_doy_cos, target_weekend, target_holiday, target_utc_offset_hours]
+  context_variants: {ctx504: all features, ctx168: "drops lag 336, biweekly, rolling 504"}
+  demand_only_ablation: drops every calendar_known feature except lead
+  forbidden: [eia_DF, weather, "y[target-24h] for k>24", centered or forward-looking windows, backward fill]
+
+models:
+  last_value: {}
+  daily_seasonal_recursive: {}
+  weekly_seasonal: {reference: true}
+  ridge:
+    alphas: [0.1, 1.0, 10.0, 100.0, 1000.0]
+    one_hot: [lead, target_local_start_hour, target_local_weekday, target_local_month]
+    standardize: training rows only
+  harmonic_ar1:
+    k_daily: [1, 2, 3]
+    k_weekly: [1, 2, 3]
+    ar_order: 1
+    trend: constant
+    known_calendar: [target_holiday]
+    fit_window_days: 56               # trailing matured observations ending at fit cutoff
+    numerical_gate: "MLE converged, |phi| < 0.999, finite params and forecasts"
+    fit_failure_fallback: "two-step OLS + lag-1 residual autocorrelation estimate, logged as failure"
+  lightgbm:
+    objective: regression_l1
+    grid:                             # 8 configurations enumerated before fitting (cap 12)
+      num_leaves: [15, 31]
+      min_data_in_leaf: [50, 200]
+      learning_rate: [0.03, 0.1]
+    fixed: {feature_fraction: 0.9, bagging_fraction: 1.0, lambda_l2: 0.0, max_bin: 255, deterministic: true, force_row_wise: true}
+    max_trees: {0.03: 3000, 0.1: 1000}
+    early_stopping_rounds: 100
+    early_stopping_window_origins: 56   # last 56 admissible training origins inside each fit
+    final_fit: refit on all admissible rows with best iteration
+    quantiles: [0.05, 0.10, 0.50, 0.90, 0.95]
+    quantile_crossing_repair: sort quantiles per row (monotone rearrangement), rate logged
+  chronos2:
+    model_id: amazon/chronos-2
+    revision: e19c427c73837c00b5e932da5fbfede2929677ce
+    weight_sha256: ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42
+    weight_bytes: 477930472
+    device: cpu
+    dtype: float32
+    context: 504
+    prediction_length: 48
+    point: native median (0.5)
+    quantiles: [0.05, 0.10, 0.50, 0.90, 0.95]
+    pilot_origins: 8                  # pretest 2025 origins spanning months
+    gates: {max_additional_rss_gb: 8, max_warm_seconds_per_origin: 60, max_total_inference_hours: 12}
+    fallback: amazon/chronos-bolt-small (native deciles only; no native 90%)
+    origins: calibration + test (plus 2024-12 warm-up for rolling calibration seed)
+
+selection:
+  validation_metric: origin-weighted daily-path MAE on 2024 origins mature at 2025-01-01
+  within_family: lowest validation MAE (ties within 1% relative -> simpler config)
+  champion_candidates: [ridge, harmonic_ar1, lightgbm]
+  complexity_order: [ridge, harmonic_ar1, lightgbm]   # simpler-model tie rule within 1% relative MAE
+  context_rule: "primary 504 unless ctx168 validation MAE is lower by more than 1% relative"
+
+metrics:
+  primary: daily-path MAE (mean over origins of per-origin 24-target MAE)
+  secondary: [RMSE, WAPE, MASE, bias, daily_peak_error]
+  mase_scale: mean |y[t]-y[t-168h]| over valid pairs with t in 2022-01-01T01..2024-01-01T00 hour ends
+  nonnegativity_clip: none            # raw forecasts scored; invalid outputs logged
+
+contrasts:
+  primary:
+    - [champion, weekly_seasonal]
+    - [chronos2, champion]           # only if M7 executes
+  interval_level: 0.975
+  practical_threshold_relative_mae: 0.02
+  practical_threshold_sensitivity: [0.0, 0.05]
+
+bootstrap:
+  replicates: 2000
+  block_days: 7
+  sensitivity_block_days: [3, 14]
+  method: paired moving-block bootstrap within contiguous runs of eligible origins (blocks never bridge gaps)
+  seed: 20261011
+
+uncertainty:
+  levels: [0.80, 0.90]
+  residual_window_paths: 90
+  residual_window_sensitivity: 180
+  residual_by: scored step
+  residual_quantile_rule: "order statistics k_lo=floor((n+1)*alpha/2), k_hi=ceil((n+1)*(1-alpha/2)); unsupported if k_lo<1 or k_hi>n"
+  adjustment: "nonconformity E=max(l-y, y-u, 0) by step over last 90 matured paths; widen by order stat ceil((n+1)(1-alpha)); unsupported if rank>n"
+  min_support_paths: 30
+  burn_in: ["2025-01-01", "2025-03-31"]
+  assessment: ["2025-04-01", "2025-12-30"]
+  lock_rule: "per model, primary interval variant = lowest assessment WIS among variants whose 80% and 90% coverage are each within 5pp of nominal; else smallest max |coverage error|"
+  wis: "(1/(K+0.5)) * (0.5*|y-m| + sum_k alpha_k/2 * IS_alpha_k), K=2, alphas 0.2 and 0.1"
+
+reliability_slices:
+  - lead
+  - target_local_start_hour
+  - origin_month
+  - target_local_season        # DJF/MAM/JJA/SON by local interval-start date
+  - target_holiday
+  - high_demand_ex_post        # actual > 2022-2023 training 95th percentile of hourly demand
+  - large_ramp_ex_post         # |y_t - y_(t-1)| > training 95th percentile
+  - origin_known_high_anchor   # y[c] > training 95th percentile (origin-known under delay)
+reliability_low_support_distinct_origins: 30

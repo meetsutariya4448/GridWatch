@@ -1,0 +1,21 @@
+# environments and caches
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+# large / regenerable data and artifacts (frozen manifests are committed separately)
+data/raw/
+data/processed/*.parquet
+data/processed/**/*.parquet
+artifacts/
+tracking/
+model_cache/
+dist/
