@@ -13,10 +13,10 @@ judged), **passed** (gate criteria met with evidence), **failed**, **blocked** (
 | M4 Harmonic AR(1) | **passed (qualified)** | 9 configs × 12 refits; all MLE converged; 4 near-unit-root fits rejected by the gate and replaced by the logged fallback; locked config had 0 failures | — |
 | M5 LightGBM & selection | **passed** | 8-config grid, ctx168 + demand-only ablations; champion LightGBM locked (configs/locked_selection.yaml, docs/selection_record.md) using origins ≤ 2024-12-30 | — |
 | M6 MLflow evidence | **passed** | SQLite + local artifacts; 28 child runs; evidence/mlflow_recovery_check_validation2024.json (artifact by run ID, hash, model reload max diff 0.0, DuckDB score = logged metric, shared denominators); UI bound to 127.0.0.1 | — |
-| M7 Chronos-2 | **executing** (pretest done; test pending Phase 4) | pinned weights verified; adapter tests (grouping isolation + positive control, native quantiles); pilot gates passed; 396 pretest origins, 0 failures; docs/pretrained_model_audit.md | — |
+| M7 Chronos-2 | **passed** | pinned weights verified; adapter tests (grouping isolation + positive control, native quantiles); pilot gates passed; 396 pretest + 273 test origins (+273 delay-48), 0 failures; docs/pretrained_model_audit.md; evidence/m7/ | — |
 | M8 Uncertainty | **passed** | configs/locked_calibration.yaml (lock committed before test); reports/calibration_report.md; tests/test_calibration.py (maturity, support, future-residual invariance, rank rules) | — |
-| M9 Reliability & paired inference | planned | — | M8 |
-| M10 Figures; S3 | planned | — | M9; S3 needs separate approval + non-root credentials |
+| M9 Reliability & paired inference | **passed** | reports/reliability_report.md; reports/tables/test2026_*; 2,000-replicate paired block bootstrap (7/3/14 days); slices with support flags; delay-48 sensitivity | — |
+| M10 Figures; S3 | **local figures passed; S3 pending-approval** | reports/figures/fig1–fig6 (PNG+SVG, rendered and inspected); docs/aws_resource_plan.md, configs/aws policy, scripts/s3_roundtrip.py (not executed) | S3: user approval of the plan + non-root `gridwatch-s3` profile |
 | M11 Tests & clean rebuild | planned | — | M0–M10 |
 | M12 Evidence & interview | planned | — | M11 |
 
@@ -52,3 +52,10 @@ judged), **passed** (gate criteria met with evidence), **failed**, **blocked** (
   forecasts bit-for-bit). Calibration developed on 2025 (274 assessment origins) and locked:
   LightGBM → quantile + past-only adjustment; Chronos-2 → native + adjustment; others → 90-path residual
   intervals. **Phase 3 gate: passed for M8; M7 pretrained test inference is executed in Phase 4.**
+- 2026-10-11: Phase 4 — 2026 test forecasts produced only after both locks were committed: all 8 point
+  models and LightGBM quantile models (273/273 origins, 0 failures) and Chronos-2 (273 origins, 12.2 s, 0
+  failures). Primary results: LightGBM − weekly naive −37.7% MAE (97.5% interval −45.2% … −29.4%); Chronos-2 −
+  LightGBM +3.9% (−2.6% … +10.9%, inconclusive). Locked intervals 81.4%/91.3% (LightGBM) and 81.7%/91.2%
+  (Chronos-2). Delay-48 sensitivity executed. Six figures, memo, methods, model cards, reliability and runtime
+  reports written. S3 plan written and prices rechecked; **S3 round trip not executed (pending approval)**.
+  Phase 4 gate: local parts passed; polished S3 sub-gate pending.

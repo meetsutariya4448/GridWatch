@@ -56,7 +56,7 @@
    "mlflow_val_mae": 2888.197989112344,
    "origins": 365,
    "targets": 8760,
-   "duckdb_rmse": 4028.017462806076,
+   "duckdb_rmse": 4028.0174628060754,
    "mlflow_val_rmse": 4028.017462806076
   },
   {
@@ -66,6 +66,6 @@
    "mismatches": []
   }
  ],
- "run_index_rows": 30,
+ "run_index_rows": 67,
  "all_passed": true
 }
