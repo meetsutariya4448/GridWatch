@@ -60,7 +60,8 @@ def main():
         mlflow.set_tags({**tags, "stage": STAGE, "role": "parent"})
         src = pd.DataFrame({"hour_end_utc": series.index, "demand_mwh": series.to_numpy()})
         ds = mlflow.data.from_pandas(src, name=f"EIA930_{data.region()}_D_{data.SNAP}",
-                                     source=f"eia-api-v2:electricity/rto/region-data;{data.SNAP}",
+                                     source=("https://api.eia.gov/v2/electricity/rto/region-data/data/?frequency=hourly"
+                                             f"&facets[respondent][]={data.region()}&facets[type][]=D"),
                                      digest=data.snapshot_hash()[:16])
         mlflow.log_input(ds, context="training+validation")
         mlflow.log_artifact(str(CONFIG_DIR / "protocol.yaml"))
