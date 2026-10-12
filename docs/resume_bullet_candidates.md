@@ -1,7 +1,7 @@
 # Resume bullet candidates (not applied to any resume)
 
 Every number below is measured and traceable to `evidence/claim_ledger.md`. Pick 2–3 for a given role. Do not add
-savings, outage prevention, production deployment or AWS execution — none occurred.
+savings, outage prevention, production deployment or cloud compute — none occurred.
 
 1. **Forecasting + evaluation** — Backtested 8 demand-forecasting methods on 273 daily origins (6,552 hourly targets)
    of ERCOT EIA-930 data under an explicit 24-hour data-delay protocol; a validation-locked LightGBM model reduced
@@ -21,9 +21,14 @@ savings, outage prevention, production deployment or AWS execution — none occu
 4. **Data engineering / reproducibility** — Acquired and audited 42,361 hourly EIA records per region with DuckDB SQL
    (grid, duplicate, gap, unit and DST reconciliation against official bulk files); tracked 60+ runs in MLflow with
    data/code hashes, reloaded models to reproduce predictions exactly, and verified a clean rebuild from a locked
-   environment.
+   environment (91/91 outputs matched).
    *Evidence: C1, C3, C5, rebuild — evidence/rebuild_report.md.*
+
+5. **Optional cloud clause** (only if relevant) — Verified a least-privilege S3 artifact round trip (58 objects,
+   SHA-256-checked, public and out-of-prefix access denied, resources deleted).
+   *Evidence: C11 — evidence/aws/.*
 
 ATS-relevant terms that are truthful for this project: Python, pandas, SQL/DuckDB, LightGBM, scikit-learn, statsmodels,
 PyTorch (inference only), MLflow, time-series forecasting, model evaluation, prediction intervals/calibration, bootstrap,
-Git. Not truthful here: AWS (not executed), deployment/production, real-time systems, Spark.
+Git, AWS S3 (storage round trip only). Not truthful here: AWS compute/SageMaker, deployment/production, real-time
+systems, Spark.

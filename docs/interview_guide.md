@@ -114,8 +114,11 @@ difficult ones. Numbers are from `reports/tables/` and are reproduced by `script
     score in DuckDB.
 35. **How do you reproduce the results?** `uv sync --frozen`, frozen raw pages, pinned weights; `scripts/rebuild_all.sh`
     in a clean clone; compared keys exactly and values within tolerances frozen beforehand (`evidence/rebuild_report.md`).
-36. **Why was AWS limited to S3, and did you run it?** Small data and CPU inference fit locally; S3 was only for an
-    artifact round trip and was not executed pending separate approval — so no AWS claim is made.
+36. **Why was AWS limited to S3, and what exactly ran?** Small data and CPU inference fit locally. After separate
+    approval, one private bucket held 58 objects (18.9 MB) for about 2.5 minutes. Every download matched SHA-256;
+    anonymous, plain-HTTP and out-of-prefix requests were denied; the bucket was deleted. Estimated cost ≤ $0.0021, bill
+    pending. A non-root, bucket- and prefix-scoped IAM user was used. Gap disclosed: the post-delete HeadBucket code
+    wasn't recorded.
 37. **Can you promise a $1 AWS cap?** No; Budgets alerts are not hard caps; the plan enforces activity limits.
 38. **What would make this impressive if Chronos had lost clearly?** Strong baselines, fair protocol, calibrated
     uncertainty, measured compute trade-off and honest negative evidence — the same as now.

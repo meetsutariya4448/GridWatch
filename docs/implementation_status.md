@@ -17,8 +17,8 @@ judged), **passed** (gate criteria met with evidence), **failed**, **blocked** (
 | M8 Uncertainty | **passed** | configs/locked_calibration.yaml (lock committed before test); reports/calibration_report.md; tests/test_calibration.py (maturity, support, future-residual invariance, rank rules) | — |
 | M9 Reliability & paired inference | **passed** | reports/reliability_report.md; reports/tables/test2026_*; 2,000-replicate paired block bootstrap (7/3/14 days); slices with support flags; delay-48 sensitivity | — |
 | M10 Figures; S3 | **passed** (S3 executed; billing and IAM cleanup follow-ups open) | reports/figures/fig1–fig6; approved S3 round trip 12/12 checks (58 objects, 18.9 MB, SHA-256 verified, denial probes, bucket deleted): evidence/aws/ | User: delete IAM user/key; check bill after settlement; console-confirm no bucket remains |
-| M11 Tests & clean rebuild | planned | — | M0–M10 |
-| M12 Evidence & interview | planned | — | M11 |
+| M11 Tests & clean rebuild | **passed** | 48 tests pass; clean clone + fresh uv env rebuild 91/91 items (max diff 0.0); headline recomputation 135/135 (evidence/) | — |
+| M12 Evidence & interview | **passed** | evidence/claim_ledger.md; docs/interview_guide.md (40 Q, 10 hard); docs/resume_bullet_candidates.md; DELIVERABLES.md; dist/ release + SHA256SUMS | — |
 
 ## Log
 
@@ -63,3 +63,8 @@ judged), **passed** (gate criteria met with evidence), **failed**, **blocked** (
   12/12 checks passed; estimated cost ≤ $0.0021. Cleanup: objects and bucket deleted via API; the HeadBucket error
   code was not recorded (documented; console confirmation requested). IAM user/key deletion and bill check remain
   user actions.
+- 2026-10-12: Phase 5 — required tests extended (fit maturity at month/year boundaries, delay-48 adapter, crossing
+  repair, MLflow recovery round trip): 48 passed. Clean rebuild in a fresh clone/env from frozen raw data: 91/91
+  comparison items within frozen tolerances (all numeric max diff 0.0) after fixing one table that had been produced
+  by an ad-hoc command. Independent DuckDB/Python headline recomputation 135/135. **Completion tier: polished**, with
+  open user follow-ups (IAM user/key deletion, bill check, console bucket confirmation).

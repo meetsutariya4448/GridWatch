@@ -6,8 +6,9 @@ issues a 48-step forecast and only steps 25–48 are scored. The study compares 
 regression with AR(1) errors, LightGBM and a pinned Chronos-2 foundation model. It tests calibrated 80%/90% intervals
 and reports where forecasts fail. A simpler model winning was an acceptable outcome.
 
-**Status:** core milestones M0–M12 executed and verified locally; Chronos-2 comparison executed; **S3 artifact round
-trip not executed (pending separate approval)**. See [DELIVERABLES.md](DELIVERABLES.md) and
+**Status:** milestones M0–M12 executed and verified, including the pinned Chronos-2 comparison and one approved,
+bounded S3 artifact round trip (58 objects, checksums verified, bucket deleted). Open user follow-ups: delete the
+temporary IAM user/key and check the AWS bill after settlement. See [DELIVERABLES.md](DELIVERABLES.md) and
 [docs/implementation_status.md](docs/implementation_status.md).
 
 ## Main results (final test: 273 daily origins, Jan 1 – Sep 30 2026, 6,552 hourly targets, no exclusions)
@@ -72,5 +73,5 @@ evidence/   claim ledger, MLflow index, rebuild and recomputation checks, Chrono
 
 Revised data, not historical release vintages; the 24-hour delay is an assumption; one region; January–September only;
 interval coverage is empirical and hourly-marginal; Chronos-2 may have seen ERCOT load during pretraining. No business
-impact, savings, deployment or AWS execution is claimed. Data: U.S. Energy Information Administration (EIA-930),
+impact, savings, deployment or cloud compute is claimed; AWS use was limited to one temporary S3 round trip. Data: U.S. Energy Information Administration (EIA-930),
 accessed 2026-10-11; EIA does not endorse this work.

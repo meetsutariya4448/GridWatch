@@ -2,7 +2,7 @@
  "checks": [
   {
    "check": "last_value mae",
-   "duckdb_or_recomputed": 9584.354395604398,
+   "duckdb_or_recomputed": 9584.354395604396,
    "reported": 9584.354395604396,
    "passed": true
   },
@@ -38,7 +38,7 @@
   },
   {
    "check": "daily_seasonal mae",
-   "duckdb_or_recomputed": 3569.3392857142862,
+   "duckdb_or_recomputed": 3569.339285714286,
    "reported": 3569.339285714286,
    "passed": true
   },
@@ -56,7 +56,7 @@
   },
   {
    "check": "daily_seasonal bias",
-   "duckdb_or_recomputed": -104.78495115995112,
+   "duckdb_or_recomputed": -104.78495115995106,
    "reported": -104.7849511599512,
    "passed": true
   },
@@ -74,7 +74,7 @@
   },
   {
    "check": "weekly_seasonal mae",
-   "duckdb_or_recomputed": 4288.095543345543,
+   "duckdb_or_recomputed": 4288.095543345544,
    "reported": 4288.095543345544,
    "passed": true
   },
@@ -116,7 +116,7 @@
   },
   {
    "check": "ridge rmse",
-   "duckdb_or_recomputed": 3887.2947844935416,
+   "duckdb_or_recomputed": 3887.2947844935425,
    "reported": 3887.294784493542,
    "passed": true
   },
@@ -146,13 +146,13 @@
   },
   {
    "check": "harmonic_ar1 mae",
-   "duckdb_or_recomputed": 3725.991046789848,
+   "duckdb_or_recomputed": 3725.9910467898485,
    "reported": 3725.991046789849,
    "passed": true
   },
   {
    "check": "harmonic_ar1 rmse",
-   "duckdb_or_recomputed": 5040.08174633694,
+   "duckdb_or_recomputed": 5040.081746336941,
    "reported": 5040.08174633694,
    "passed": true
   },
@@ -164,7 +164,7 @@
   },
   {
    "check": "harmonic_ar1 bias",
-   "duckdb_or_recomputed": -468.4881378752535,
+   "duckdb_or_recomputed": -468.4881378752538,
    "reported": -468.4881378752535,
    "passed": true
   },
@@ -182,7 +182,7 @@
   },
   {
    "check": "lightgbm mae",
-   "duckdb_or_recomputed": 2669.6555048624323,
+   "duckdb_or_recomputed": 2669.6555048624327,
    "reported": 2669.6555048624323,
    "passed": true
   },
@@ -194,13 +194,13 @@
   },
   {
    "check": "lightgbm wape",
-   "duckdb_or_recomputed": 0.04438916183447275,
+   "duckdb_or_recomputed": 0.044389161834472744,
    "reported": 0.0443891618344727,
    "passed": true
   },
   {
    "check": "lightgbm bias",
-   "duckdb_or_recomputed": -283.6482491441722,
+   "duckdb_or_recomputed": -283.64824914417227,
    "reported": -283.64824914417215,
    "passed": true
   },
@@ -218,13 +218,13 @@
   },
   {
    "check": "lightgbm_demand_only mae",
-   "duckdb_or_recomputed": 2810.0227026754237,
+   "duckdb_or_recomputed": 2810.0227026754233,
    "reported": 2810.0227026754237,
    "passed": true
   },
   {
    "check": "lightgbm_demand_only rmse",
-   "duckdb_or_recomputed": 3857.0798815455864,
+   "duckdb_or_recomputed": 3857.079881545586,
    "reported": 3857.079881545586,
    "passed": true
   },
@@ -236,7 +236,7 @@
   },
   {
    "check": "lightgbm_demand_only bias",
-   "duckdb_or_recomputed": -338.9707781094963,
+   "duckdb_or_recomputed": -338.97077810949617,
    "reported": -338.9707781094963,
    "passed": true
   },
@@ -254,7 +254,7 @@
   },
   {
    "check": "chronos2 mae",
-   "duckdb_or_recomputed": 2772.789170410752,
+   "duckdb_or_recomputed": 2772.7891704107515,
    "reported": 2772.7891704107524,
    "passed": true
   },
