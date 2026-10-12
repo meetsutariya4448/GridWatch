@@ -141,7 +141,12 @@ def main():
             check("no incomplete multipart uploads remain", not mpu.get("Uploads"))
             aws("s3api", "delete-bucket", "--bucket", bucket)
             r = aws("s3api", "head-bucket", "--bucket", bucket, check=False, tier="tier2")
-            check("bucket deleted (HeadBucket fails)", r.returncode != 0)
+            g = aws("s3api", "get-bucket-location", "--bucket", bucket, check=False, tier="tier2")
+            check("bucket deleted (HeadBucket 404 and NoSuchBucket)", r.returncode != 0 and "404" in r.stderr
+                  and "NoSuchBucket" in g.stderr, head_bucket_error=r.stderr.strip()[-80:], location_error=g.stderr.strip()[-80:])
+            priv = ROOT / "evidence" / "aws" / "private"
+            priv.mkdir(parents=True, exist_ok=True)
+            (priv / "bucket_name.txt").write_text(bucket + "\n")  # local only; evidence/aws/private is git-ignored
     gb = sum(p.stat().st_size for p in src) / 1e9
     ledger.update({"requests": COUNT, "objects": len(src), "bytes": sum(p.stat().st_size for p in src),
                    "estimated_usd": {"storage": gb * 0.023 / 30 / 24, "tier1": COUNT["tier1"] * 0.005 / 1000,

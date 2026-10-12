@@ -1,0 +1,79 @@
+{
+ "started_at_utc": "2026-10-12T00:00:47.491948+00:00",
+ "region": "us-east-1",
+ "checks": [
+  {
+   "check": "caller is not root",
+   "passed": true,
+   "arn_redacted": "arn:aws:iam::<account>:user/gridwatch-s3-operator"
+  },
+  {
+   "check": "bundle within caps",
+   "passed": true,
+   "objects": 58,
+   "bytes": 18871295
+  },
+  {
+   "check": "all Block Public Access settings on",
+   "passed": true
+  },
+  {
+   "check": "ACLs disabled (BucketOwnerEnforced)",
+   "passed": true
+  },
+  {
+   "check": "listed objects equal uploaded objects",
+   "passed": true,
+   "objects": 58,
+   "bytes": 18871295
+  },
+  {
+   "check": "every downloaded object matches local SHA-256",
+   "passed": true,
+   "verified": 58,
+   "mismatches": []
+  },
+  {
+   "check": "anonymous HTTPS GET denied (403)",
+   "passed": true
+  },
+  {
+   "check": "plain-HTTP request denied by bucket policy",
+   "passed": true
+  },
+  {
+   "check": "PUT outside project prefix denied",
+   "passed": true
+  },
+  {
+   "check": "LIST outside project prefix denied",
+   "passed": true
+  },
+  {
+   "check": "no incomplete multipart uploads remain",
+   "passed": true
+  },
+  {
+   "check": "bucket deleted (HeadBucket fails)",
+   "passed": true
+  }
+ ],
+ "bucket_redacted": "gridwatch-artifacts-<suffix>",
+ "upload_seconds": 54.02200483300112,
+ "download_seconds": 45.774590041999545,
+ "requests": {
+  "tier1": 69,
+  "tier2": 63
+ },
+ "objects": 58,
+ "bytes": 18871295,
+ "estimated_usd": {
+  "storage": 6.028330347222223e-07,
+  "tier1": 0.00034500000000000004,
+  "tier2": 2.52e-05,
+  "egress_if_no_free_allowance": 0.0016984165499999999
+ },
+ "finished_at_utc": "2026-10-12T00:03:16.441974+00:00",
+ "billing_follow_up": "check Bills page for gross usage, credits and net charge after settlement",
+ "all_passed": true
+}

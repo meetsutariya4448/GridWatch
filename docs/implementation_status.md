@@ -16,7 +16,7 @@ judged), **passed** (gate criteria met with evidence), **failed**, **blocked** (
 | M7 Chronos-2 | **passed** | pinned weights verified; adapter tests (grouping isolation + positive control, native quantiles); pilot gates passed; 396 pretest + 273 test origins (+273 delay-48), 0 failures; docs/pretrained_model_audit.md; evidence/m7/ | — |
 | M8 Uncertainty | **passed** | configs/locked_calibration.yaml (lock committed before test); reports/calibration_report.md; tests/test_calibration.py (maturity, support, future-residual invariance, rank rules) | — |
 | M9 Reliability & paired inference | **passed** | reports/reliability_report.md; reports/tables/test2026_*; 2,000-replicate paired block bootstrap (7/3/14 days); slices with support flags; delay-48 sensitivity | — |
-| M10 Figures; S3 | **local figures passed; S3 pending-approval** | reports/figures/fig1–fig6 (PNG+SVG, rendered and inspected); docs/aws_resource_plan.md, configs/aws policy, scripts/s3_roundtrip.py (not executed) | S3: user approval of the plan + non-root `gridwatch-s3` profile |
+| M10 Figures; S3 | **passed** (S3 executed; billing and IAM cleanup follow-ups open) | reports/figures/fig1–fig6; approved S3 round trip 12/12 checks (58 objects, 18.9 MB, SHA-256 verified, denial probes, bucket deleted): evidence/aws/ | User: delete IAM user/key; check bill after settlement; console-confirm no bucket remains |
 | M11 Tests & clean rebuild | planned | — | M0–M10 |
 | M12 Evidence & interview | planned | — | M11 |
 
@@ -59,3 +59,7 @@ judged), **passed** (gate criteria met with evidence), **failed**, **blocked** (
   (Chronos-2). Delay-48 sensitivity executed. Six figures, memo, methods, model cards, reliability and runtime
   reports written. S3 plan written and prices rechecked; **S3 round trip not executed (pending approval)**.
   Phase 4 gate: local parts passed; polished S3 sub-gate pending.
+- 2026-10-12 00:00–00:03 UTC: S3 round trip executed after user approval with the non-root `gridwatch-s3` profile;
+  12/12 checks passed; estimated cost ≤ $0.0021. Cleanup: objects and bucket deleted via API; the HeadBucket error
+  code was not recorded (documented; console confirmation requested). IAM user/key deletion and bill check remain
+  user actions.

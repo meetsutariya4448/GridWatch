@@ -19,3 +19,5 @@ artifacts/
 tracking/
 model_cache/
 dist/
+# local-only AWS identifiers
+evidence/aws/private/
