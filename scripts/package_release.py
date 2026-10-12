@@ -17,7 +17,7 @@ NAME = "GridWatch_release_v1.0.0"
 INCLUDE_DIRS = ["configs", "docs", "evidence", "reports", "scripts", "sql", "src", "tests", "data/processed",
                 "data/raw/eia_api", "data/raw/eia_bulk", "artifacts/forecasts", "artifacts/intervals"]
 INCLUDE_FILES = ["README.md", "DELIVERABLES.md", "pyproject.toml", "uv.lock", ".gitignore", ".env.example"]
-EXCLUDE_PARTS = {".venv", "__pycache__", ".pytest_cache", "model_cache", "tracking", "mlruns", ".git", "dist"}
+EXCLUDE_PARTS = {".venv", "__pycache__", ".pytest_cache", "model_cache", "tracking", "mlruns", ".git", "dist", "private"}
 
 
 def excluded(p: Path) -> bool:
