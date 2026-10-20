@@ -21,3 +21,13 @@ model_cache/
 dist/
 # local-only AWS identifiers
 evidence/aws/private/
+
+# GitHub publication: local credentials and machine state
+.env
+.env.*
+!.env.example
+.aws/
+.ssh/
+.databrickscfg
+*.pem
+*.key

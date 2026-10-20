@@ -1,5 +1,7 @@
 # GridWatch — next-day electricity-demand forecasting under a 24-hour data delay
 
+Source repository: [GridWatch](https://github.com/meetsutariya4448/GridWatch). See [GitHub publication scope](docs/github_publication.md) for included assets and reproduction boundaries.
+
 A retrospective forecasting and reliability study of ERCOT hourly demand (EIA-930). At 00:00 UTC each day, forecast
 the next 24 hourly demand values when the newest available observation is assumed to be 24 hours old, so every model
 issues a 48-step forecast and only steps 25–48 are scored. The study compares seasonal baselines, ridge, harmonic
