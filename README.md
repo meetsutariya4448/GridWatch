@@ -53,6 +53,10 @@ uv sync --frozen
 .venv/bin/python scripts/compare_rebuild.py <path-to-another-build>   # optional comparison
 ```
 
+Run `.venv/bin/python -m pytest` after syncing the environment. In a GitHub checkout, the suite verifies
+the published snapshot CSV and JSON against the frozen manifest. The frozen-registry reconciliation
+also runs when both local Parquet files from the frozen snapshot are present.
+
 Optional MLflow UI (localhost only):
 `.venv/bin/mlflow ui --backend-store-uri sqlite:///tracking/mlflow.db --host 127.0.0.1 --port 5000`.
 
