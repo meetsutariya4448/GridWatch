@@ -33,7 +33,14 @@ temporary IAM user/key and check the AWS bill after settlement. See [DELIVERABLE
   [reliability](reports/reliability_report.md), [calibration](reports/calibration_report.md),
   [model cards](reports/model_cards.md), [figures](reports/figures/).
 
-## Reproduce
+## Check a fresh checkout
+
+Run `uv sync --frozen` (on macOS, install `libomp` first), then run `uv run --frozen python -m pytest -ra`.
+No EIA key or model download is needed for this check. The suite verifies the published snapshot CSV
+and JSON against the frozen manifest. It reports skips for frozen-registry reconciliation when either
+local Parquet file is missing and for Chronos adapter tests when the pinned weights are absent.
+
+## Reproduce the study
 
 ```bash
 # 1. Environment (Python 3.12 arm64; macOS also needs: brew install libomp)
@@ -52,10 +59,6 @@ uv sync --frozen
 ./scripts/rebuild_all.sh
 .venv/bin/python scripts/compare_rebuild.py <path-to-another-build>   # optional comparison
 ```
-
-Run `.venv/bin/python -m pytest` after syncing the environment. In a GitHub checkout, the suite verifies
-the published snapshot CSV and JSON against the frozen manifest. The frozen-registry reconciliation
-also runs when both local Parquet files from the frozen snapshot are present.
 
 Optional MLflow UI (localhost only):
 `.venv/bin/mlflow ui --backend-store-uri sqlite:///tracking/mlflow.db --host 127.0.0.1 --port 5000`.
